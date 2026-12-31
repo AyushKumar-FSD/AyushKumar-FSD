@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 46" width="540" height="138" role="img" aria-labelledby="title">
+  <title id="title">Instagram</title>
+  <defs>
+    <radialGradient id="camera" cx=".23" cy="1.08" r="1.27">
+      <stop stop-color="#ffe477"/><stop offset=".28" stop-color="#ff8c41"/>
+      <stop offset=".56" stop-color="#ee2a72"/><stop offset=".8" stop-color="#bb33b9"/><stop offset="1" stop-color="#675af2"/>
+    </radialGradient>
+    <linearGradient id="night" x2=".2" y2="1">
+      <stop stop-color="#302952"/><stop offset="1" stop-color="#1a1839"/>
+    </linearGradient>
+  </defs>
+  <g shape-rendering="crispEdges">
+    <path fill="#100e27" d="M6 0H174v3h3v3h3v34h-3v3h-3v3H6v-3H3v-3H0V6h3V3h3z"/>
+    <path fill="url(#night)" d="M6 2H174v3h3v34h-3v3H6v-3H3V5h3z"/>
+    <path fill="#ff81a1" d="M6 1h168v2H6zM3 3h3v2H3zM174 3h3v2h-3z"/>
+    <path fill="#ffaf9a" d="M157 16h11v11h-3v-6h-2v3h-3v3h-3v3h-3v-3h3v-3h3v-3h3v-2h-6z"/>
+  </g>
+  <g transform="translate(12 9) scale(1.1)">
+    <rect x=".5" y=".5" width="23" height="23" rx="6.2" fill="url(#camera)"/>
+    <g fill="none" stroke="white" stroke-width="1.7">
+      <rect x="4.3" y="4.3" width="15.4" height="15.4" rx="4.6"/>
+      <circle cx="12" cy="12" r="3.7"/>
+    </g>
+    <circle cx="17" cy="7.2" r="1.05" fill="white"/>
+  </g>
+  <text x="96" y="28" font-family="Arial,Helvetica,sans-serif" font-size="16.5" font-weight="700" text-anchor="middle" fill="#fff5e8">Instagram</text>
+</svg>
