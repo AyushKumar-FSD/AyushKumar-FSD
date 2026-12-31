@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 330" width="1350" height="495" role="img" aria-labelledby="title">
-  <title id="title">Contribution snake · Past year · 192 contributions on 24 active days · Best streak 5 days · Peak day 60 contributions</title>
+  <title id="title">Contribution snake · Past year · 223 contributions on 32 active days · Best streak 10 days · Peak day 60 contributions</title>
   <defs>
     <linearGradient id="sky" x2="1" y2=".6">
       <stop stop-color="#111331"/><stop offset=".7" stop-color="#27204c"/><stop offset="1" stop-color="#49265c"/>
@@ -19,107 +19,127 @@
       .labels text {font-family:Arial,Helvetica,sans-serif;font-size:23px;fill:#e2dafa}
       .part {transform:translateX(-50px)}
       @media (prefers-reduced-motion: no-preference) {
-        .part {animation: travel 12650ms linear infinite both}
-        .face {animation: face 12650ms steps(1) infinite}
-        .c2 {animation: eat2 12650ms steps(1) infinite}
-        @keyframes eat2 {1.8182% {opacity:0}}
-        .c6 {animation: eat6 12650ms steps(1) infinite}
-        @keyframes eat6 {5.4545% {opacity:0}}
-        .c13 {animation: eat13 12650ms steps(1) infinite}
-        @keyframes eat13 {11.8182% {opacity:0}}
-        .c31 {animation: eat31 12650ms steps(1) infinite}
-        @keyframes eat31 {28.1818% {opacity:0}}
-        .c38 {animation: eat38 12650ms steps(1) infinite}
-        @keyframes eat38 {34.5455% {opacity:0}}
-        .c40 {animation: eat40 12650ms steps(1) infinite}
-        @keyframes eat40 {36.3636% {opacity:0}}
-        .c41 {animation: eat41 12650ms steps(1) infinite}
-        @keyframes eat41 {37.2727% {opacity:0}}
-        .c45 {animation: eat45 12650ms steps(1) infinite}
-        @keyframes eat45 {40.9091% {opacity:0}}
-        .c48 {animation: eat48 12650ms steps(1) infinite}
-        @keyframes eat48 {43.6364% {opacity:0}}
-        .c49 {animation: eat49 12650ms steps(1) infinite}
-        @keyframes eat49 {44.5455% {opacity:0}}
-        .c51 {animation: eat51 12650ms steps(1) infinite}
-        @keyframes eat51 {46.3636% {opacity:0}}
-        .c54 {animation: eat54 12650ms steps(1) infinite}
-        @keyframes eat54 {49.0909% {opacity:0}}
-        .c56 {animation: eat56 12650ms steps(1) infinite}
-        @keyframes eat56 {50.9091% {opacity:0}}
-        .c69 {animation: eat69 12650ms steps(1) infinite}
-        @keyframes eat69 {62.7273% {opacity:0}}
-        .c78 {animation: eat78 12650ms steps(1) infinite}
-        @keyframes eat78 {70.9091% {opacity:0}}
-        .c86 {animation: eat86 12650ms steps(1) infinite}
-        @keyframes eat86 {78.1818% {opacity:0}}
-        .c87 {animation: eat87 12650ms steps(1) infinite}
-        @keyframes eat87 {79.0909% {opacity:0}}
-        .c89 {animation: eat89 12650ms steps(1) infinite}
-        @keyframes eat89 {80.9091% {opacity:0}}
-        .c90 {animation: eat90 12650ms steps(1) infinite}
-        @keyframes eat90 {81.8182% {opacity:0}}
-        .c92 {animation: eat92 12650ms steps(1) infinite}
-        @keyframes eat92 {83.6364% {opacity:0}}
-        .c93 {animation: eat93 12650ms steps(1) infinite}
-        @keyframes eat93 {84.5455% {opacity:0}}
-        .c94 {animation: eat94 12650ms steps(1) infinite}
-        @keyframes eat94 {85.4545% {opacity:0}}
-        .c95 {animation: eat95 12650ms steps(1) infinite}
-        @keyframes eat95 {86.3636% {opacity:0}}
-        .c97 {animation: eat97 12650ms steps(1) infinite}
-        @keyframes eat97 {88.1818% {opacity:0}}
+        .part {animation: travel 13800ms linear infinite both}
+        .face {animation: face 13800ms steps(1) infinite}
+        .c2 {animation: eat2 13800ms steps(1) infinite}
+        @keyframes eat2 {1.6667% {opacity:0}}
+        .c6 {animation: eat6 13800ms steps(1) infinite}
+        @keyframes eat6 {5.0000% {opacity:0}}
+        .c11 {animation: eat11 13800ms steps(1) infinite}
+        @keyframes eat11 {9.1667% {opacity:0}}
+        .c12 {animation: eat12 13800ms steps(1) infinite}
+        @keyframes eat12 {10.0000% {opacity:0}}
+        .c13 {animation: eat13 13800ms steps(1) infinite}
+        @keyframes eat13 {10.8333% {opacity:0}}
+        .c18 {animation: eat18 13800ms steps(1) infinite}
+        @keyframes eat18 {15.0000% {opacity:0}}
+        .c19 {animation: eat19 13800ms steps(1) infinite}
+        @keyframes eat19 {15.8333% {opacity:0}}
+        .c20 {animation: eat20 13800ms steps(1) infinite}
+        @keyframes eat20 {16.6667% {opacity:0}}
+        .c37 {animation: eat37 13800ms steps(1) infinite}
+        @keyframes eat37 {30.8333% {opacity:0}}
+        .c44 {animation: eat44 13800ms steps(1) infinite}
+        @keyframes eat44 {36.6667% {opacity:0}}
+        .c45 {animation: eat45 13800ms steps(1) infinite}
+        @keyframes eat45 {37.5000% {opacity:0}}
+        .c46 {animation: eat46 13800ms steps(1) infinite}
+        @keyframes eat46 {38.3333% {opacity:0}}
+        .c48 {animation: eat48 13800ms steps(1) infinite}
+        @keyframes eat48 {40.0000% {opacity:0}}
+        .c51 {animation: eat51 13800ms steps(1) infinite}
+        @keyframes eat51 {42.5000% {opacity:0}}
+        .c52 {animation: eat52 13800ms steps(1) infinite}
+        @keyframes eat52 {43.3333% {opacity:0}}
+        .c55 {animation: eat55 13800ms steps(1) infinite}
+        @keyframes eat55 {45.8333% {opacity:0}}
+        .c58 {animation: eat58 13800ms steps(1) infinite}
+        @keyframes eat58 {48.3333% {opacity:0}}
+        .c61 {animation: eat61 13800ms steps(1) infinite}
+        @keyframes eat61 {50.8333% {opacity:0}}
+        .c66 {animation: eat66 13800ms steps(1) infinite}
+        @keyframes eat66 {55.0000% {opacity:0}}
+        .c79 {animation: eat79 13800ms steps(1) infinite}
+        @keyframes eat79 {65.8333% {opacity:0}}
+        .c88 {animation: eat88 13800ms steps(1) infinite}
+        @keyframes eat88 {73.3333% {opacity:0}}
+        .c94 {animation: eat94 13800ms steps(1) infinite}
+        @keyframes eat94 {78.3333% {opacity:0}}
+        .c96 {animation: eat96 13800ms steps(1) infinite}
+        @keyframes eat96 {80.0000% {opacity:0}}
+        .c97 {animation: eat97 13800ms steps(1) infinite}
+        @keyframes eat97 {80.8333% {opacity:0}}
+        .c98 {animation: eat98 13800ms steps(1) infinite}
+        @keyframes eat98 {81.6667% {opacity:0}}
+        .c99 {animation: eat99 13800ms steps(1) infinite}
+        @keyframes eat99 {82.5000% {opacity:0}}
+        .c100 {animation: eat100 13800ms steps(1) infinite}
+        @keyframes eat100 {83.3333% {opacity:0}}
+        .c103 {animation: eat103 13800ms steps(1) infinite}
+        @keyframes eat103 {85.8333% {opacity:0}}
+        .c104 {animation: eat104 13800ms steps(1) infinite}
+        @keyframes eat104 {86.6667% {opacity:0}}
+        .c105 {animation: eat105 13800ms steps(1) infinite}
+        @keyframes eat105 {87.5000% {opacity:0}}
+        .c106 {animation: eat106 13800ms steps(1) infinite}
+        @keyframes eat106 {88.3333% {opacity:0}}
+        .c107 {animation: eat107 13800ms steps(1) infinite}
+        @keyframes eat107 {89.1667% {opacity:0}}
       }
       @keyframes face {
         0.0000% {transform:rotate(0deg)}
-        2.7273% {transform:rotate(-90deg)}
-        5.4545% {transform:rotate(0deg)}
-        6.3636% {transform:rotate(90deg)}
-        11.8182% {transform:rotate(0deg)}
-        25.4545% {transform:rotate(-90deg)}
-        28.1818% {transform:rotate(0deg)}
-        34.5455% {transform:rotate(90deg)}
-        35.4545% {transform:rotate(0deg)}
-        36.3636% {transform:rotate(-90deg)}
+        2.5000% {transform:rotate(-90deg)}
+        5.0000% {transform:rotate(0deg)}
+        5.8333% {transform:rotate(90deg)}
+        10.8333% {transform:rotate(0deg)}
+        11.6667% {transform:rotate(-90deg)}
+        16.6667% {transform:rotate(0deg)}
+        28.3333% {transform:rotate(90deg)}
+        30.8333% {transform:rotate(0deg)}
+        37.5000% {transform:rotate(90deg)}
         40.0000% {transform:rotate(0deg)}
-        40.9091% {transform:rotate(90deg)}
-        45.4545% {transform:rotate(0deg)}
-        46.3636% {transform:rotate(-90deg)}
-        50.0000% {transform:rotate(0deg)}
-        61.8182% {transform:rotate(-90deg)}
-        62.7273% {transform:rotate(0deg)}
-        69.0909% {transform:rotate(90deg)}
-        74.5455% {transform:rotate(0deg)}
-        78.1818% {transform:rotate(-90deg)}
-        83.6364% {transform:rotate(0deg)}
-        84.5455% {transform:rotate(90deg)}
-        88.1818% {transform:rotate(0deg)}
+        40.8333% {transform:rotate(-90deg)}
+        45.8333% {transform:rotate(0deg)}
+        46.6667% {transform:rotate(90deg)}
+        50.8333% {transform:rotate(0deg)}
+        51.6667% {transform:rotate(-90deg)}
+        55.8333% {transform:rotate(0deg)}
+        65.8333% {transform:rotate(90deg)}
+        67.5000% {transform:rotate(0deg)}
+        73.3333% {transform:rotate(-90deg)}
+        75.0000% {transform:rotate(0deg)}
+        78.3333% {transform:rotate(90deg)}
+        83.3333% {transform:rotate(0deg)}
+        84.1667% {transform:rotate(-90deg)}
+        89.1667% {transform:rotate(0deg)}
       }
       @keyframes travel {
         0.0000% {transform:translate(-24.5px,55.5px)}
-        2.7273% {transform:translate(23.5px,55.5px)}
-        5.4545% {transform:translate(23.5px,7.5px)}
-        6.3636% {transform:translate(39.5px,7.5px)}
-        11.8182% {transform:translate(39.5px,103.5px)}
-        25.4545% {transform:translate(279.5px,103.5px)}
-        28.1818% {transform:translate(279.5px,55.5px)}
-        34.5455% {transform:translate(391.5px,55.5px)}
-        35.4545% {transform:translate(391.5px,71.5px)}
-        36.3636% {transform:translate(407.5px,71.5px)}
-        40.0000% {transform:translate(407.5px,7.5px)}
-        40.9091% {transform:translate(423.5px,7.5px)}
-        45.4545% {transform:translate(423.5px,87.5px)}
-        46.3636% {transform:translate(439.5px,87.5px)}
-        50.0000% {transform:translate(439.5px,23.5px)}
-        61.8182% {transform:translate(647.5px,23.5px)}
-        62.7273% {transform:translate(647.5px,7.5px)}
-        69.0909% {transform:translate(759.5px,7.5px)}
-        74.5455% {transform:translate(759.5px,103.5px)}
-        78.1818% {transform:translate(823.5px,103.5px)}
-        83.6364% {transform:translate(823.5px,7.5px)}
-        84.5455% {transform:translate(839.5px,7.5px)}
-        88.1818% {transform:translate(839.5px,71.5px)}
-        100.0000% {transform:translate(1047.5px,71.5px)}
+        2.5000% {transform:translate(23.5px,55.5px)}
+        5.0000% {transform:translate(23.5px,7.5px)}
+        5.8333% {transform:translate(39.5px,7.5px)}
+        10.8333% {transform:translate(39.5px,103.5px)}
+        11.6667% {transform:translate(55.5px,103.5px)}
+        16.6667% {transform:translate(55.5px,7.5px)}
+        28.3333% {transform:translate(279.5px,7.5px)}
+        30.8333% {transform:translate(279.5px,55.5px)}
+        37.5000% {transform:translate(407.5px,55.5px)}
+        40.0000% {transform:translate(407.5px,103.5px)}
+        40.8333% {transform:translate(423.5px,103.5px)}
+        45.8333% {transform:translate(423.5px,7.5px)}
+        46.6667% {transform:translate(439.5px,7.5px)}
+        50.8333% {transform:translate(439.5px,87.5px)}
+        51.6667% {transform:translate(455.5px,87.5px)}
+        55.8333% {transform:translate(455.5px,7.5px)}
+        65.8333% {transform:translate(647.5px,7.5px)}
+        67.5000% {transform:translate(647.5px,39.5px)}
+        73.3333% {transform:translate(759.5px,39.5px)}
+        75.0000% {transform:translate(759.5px,7.5px)}
+        78.3333% {transform:translate(823.5px,7.5px)}
+        83.3333% {transform:translate(823.5px,103.5px)}
+        84.1667% {transform:translate(839.5px,103.5px)}
+        89.1667% {transform:translate(839.5px,7.5px)}
+        100.0000% {transform:translate(1047.5px,7.5px)}
       }
     </style>
   </defs>
@@ -139,28 +159,36 @@
     <rect width="848" height="112" fill="url(#grid)"/>
     <rect class="c2" x="1" y="49" width="13" height="13" rx="2" fill="#dc7cca"/>
     <rect class="c6" x="17" y="1" width="13" height="13" rx="2" fill="#ff8a8c"/>
+    <rect class="c11" x="33" y="65" width="13" height="13" rx="2" fill="#dc7cca"/>
+    <rect class="c12" x="33" y="81" width="13" height="13" rx="2" fill="#9371ec"/>
     <rect class="c13" x="33" y="97" width="13" height="13" rx="2" fill="#dc7cca"/>
-    <rect class="c31" x="273" y="49" width="13" height="13" rx="2" fill="#9371ec"/>
-    <rect class="c38" x="385" y="49" width="13" height="13" rx="2" fill="#ffce80"/>
-    <rect class="c40" x="401" y="65" width="13" height="13" rx="2" fill="#dc7cca"/>
-    <rect class="c41" x="401" y="49" width="13" height="13" rx="2" fill="#ff8a8c"/>
-    <rect class="c45" x="417" y="1" width="13" height="13" rx="2" fill="#9371ec"/>
-    <rect class="c48" x="417" y="49" width="13" height="13" rx="2" fill="#9371ec"/>
-    <rect class="c49" x="417" y="65" width="13" height="13" rx="2" fill="#9371ec"/>
-    <rect class="c51" x="433" y="81" width="13" height="13" rx="2" fill="#9371ec"/>
-    <rect class="c54" x="433" y="33" width="13" height="13" rx="2" fill="#dc7cca"/>
-    <rect class="c56" x="449" y="17" width="13" height="13" rx="2" fill="#9371ec"/>
-    <rect class="c69" x="641" y="1" width="13" height="13" rx="2" fill="#dc7cca"/>
-    <rect class="c78" x="753" y="33" width="13" height="13" rx="2" fill="#dc7cca"/>
-    <rect class="c86" x="817" y="97" width="13" height="13" rx="2" fill="#ff8a8c"/>
-    <rect class="c87" x="817" y="81" width="13" height="13" rx="2" fill="#ffce80"/>
-    <rect class="c89" x="817" y="49" width="13" height="13" rx="2" fill="#ff8a8c"/>
-    <rect class="c90" x="817" y="33" width="13" height="13" rx="2" fill="#9371ec"/>
-    <rect class="c92" x="817" y="1" width="13" height="13" rx="2" fill="#ffce80"/>
-    <rect class="c93" x="833" y="1" width="13" height="13" rx="2" fill="#9371ec"/>
-    <rect class="c94" x="833" y="17" width="13" height="13" rx="2" fill="#9371ec"/>
-    <rect class="c95" x="833" y="33" width="13" height="13" rx="2" fill="#ffce80"/>
-    <rect class="c97" x="833" y="65" width="13" height="13" rx="2" fill="#dc7cca"/>
+    <rect class="c18" x="49" y="33" width="13" height="13" rx="2" fill="#9371ec"/>
+    <rect class="c19" x="49" y="17" width="13" height="13" rx="2" fill="#9371ec"/>
+    <rect class="c20" x="49" y="1" width="13" height="13" rx="2" fill="#9371ec"/>
+    <rect class="c37" x="273" y="49" width="13" height="13" rx="2" fill="#9371ec"/>
+    <rect class="c44" x="385" y="49" width="13" height="13" rx="2" fill="#ffce80"/>
+    <rect class="c45" x="401" y="49" width="13" height="13" rx="2" fill="#ff8a8c"/>
+    <rect class="c46" x="401" y="65" width="13" height="13" rx="2" fill="#dc7cca"/>
+    <rect class="c48" x="401" y="97" width="13" height="13" rx="2" fill="#9371ec"/>
+    <rect class="c51" x="417" y="65" width="13" height="13" rx="2" fill="#9371ec"/>
+    <rect class="c52" x="417" y="49" width="13" height="13" rx="2" fill="#9371ec"/>
+    <rect class="c55" x="417" y="1" width="13" height="13" rx="2" fill="#9371ec"/>
+    <rect class="c58" x="433" y="33" width="13" height="13" rx="2" fill="#dc7cca"/>
+    <rect class="c61" x="433" y="81" width="13" height="13" rx="2" fill="#9371ec"/>
+    <rect class="c66" x="449" y="17" width="13" height="13" rx="2" fill="#9371ec"/>
+    <rect class="c79" x="641" y="1" width="13" height="13" rx="2" fill="#dc7cca"/>
+    <rect class="c88" x="753" y="33" width="13" height="13" rx="2" fill="#dc7cca"/>
+    <rect class="c94" x="817" y="1" width="13" height="13" rx="2" fill="#ffce80"/>
+    <rect class="c96" x="817" y="33" width="13" height="13" rx="2" fill="#9371ec"/>
+    <rect class="c97" x="817" y="49" width="13" height="13" rx="2" fill="#ff8a8c"/>
+    <rect class="c98" x="817" y="65" width="13" height="13" rx="2" fill="#dc7cca"/>
+    <rect class="c99" x="817" y="81" width="13" height="13" rx="2" fill="#ffce80"/>
+    <rect class="c100" x="817" y="97" width="13" height="13" rx="2" fill="#ff8a8c"/>
+    <rect class="c103" x="833" y="65" width="13" height="13" rx="2" fill="#ff8a8c"/>
+    <rect class="c104" x="833" y="49" width="13" height="13" rx="2" fill="#9371ec"/>
+    <rect class="c105" x="833" y="33" width="13" height="13" rx="2" fill="#ffce80"/>
+    <rect class="c106" x="833" y="17" width="13" height="13" rx="2" fill="#dc7cca"/>
+    <rect class="c107" x="833" y="1" width="13" height="13" rx="2" fill="#9371ec"/>
     <rect class="part" x="-4.0" y="-4.0" width="8" height="8" rx="2" fill="hsl(200,80%,50%)" style="animation-delay:920ms"/>
     <rect class="part" x="-4.5" y="-4.5" width="9" height="9" rx="2" fill="hsl(193,80%,53%)" style="animation-delay:805ms"/>
     <rect class="part" x="-5.0" y="-5.0" width="10" height="10" rx="2" fill="hsl(186,80%,56%)" style="animation-delay:690ms"/>
@@ -185,8 +213,8 @@
     <path fill="#ba9dff" fill-rule="evenodd" transform="translate(720 218) scale(3)" d="M3 0h10v2h3v5h-2v1h-3v2H9v2h4v2H3v-2h4v-2H5V8H2V7H0V2h3zM2 4v2h2V4zM12 4v2h2V4z"/>
   </g>
   <g font-size="43" text-anchor="middle">
-    <text x="147" y="256">192</text><text x="373" y="256">24</text>
-    <text x="584" y="256" font-size="36">5d</text><text x="824" y="256">60</text>
+    <text x="147" y="256">223</text><text x="373" y="256">32</text>
+    <text x="584" y="256" font-size="36">10d</text><text x="824" y="256">60</text>
   </g>
   <g class="labels" text-anchor="middle">
     <text x="114" y="296">Contributions</text><text x="338" y="296">Active days</text>
