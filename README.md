@@ -1,4 +1,6 @@
-![Ayush Kumar · Full-stack developer. A cat watches the evening train cross a pixel city.](assets/ayush.svg)
+<p align="center">
+  <img src="assets/ayush.svg" width="672" alt="Ayush Kumar · Full-stack developer. A cat watches the evening train cross a pixel city.">
+</p>
 
 <p align="center">
   I build web apps with TypeScript and Python.<br>
@@ -6,38 +8,39 @@
 </p>
 
 <p align="center">
-  <img src="assets/tools.svg" width="630" alt="My tools include TypeScript, Python, React, Node.js, PostgreSQL and Docker.">
+  <img src="assets/tools.svg" width="456" alt="My tools include TypeScript, Python, React, Node.js, PostgreSQL and Docker.">
 </p>
 
 <p align="center">
-  <a href="https://github.com/AyushKumar-FSD?tab=repositories"><img src="assets/repositories.svg" width="31%" alt="Repositories"></a>
-  <a href="https://www.linkedin.com/in/ayushkumar-fsd"><img src="assets/linkedin.svg" width="31%" alt="LinkedIn"></a>
-  <a href="https://www.instagram.com/ayushinwonderland/"><img src="assets/instagram.svg" width="31%" alt="Instagram"></a>
+  <a href="https://github.com/AyushKumar-FSD?tab=repositories"><img src="assets/repositories.svg" width="102" alt="Repositories"></a>
+  <a href="https://www.linkedin.com/in/ayushkumar-fsd"><img src="assets/linkedin.svg" width="78" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/ayushinwonderland/"><img src="assets/instagram.svg" width="88" alt="Instagram"></a>
 </p>
 
-![A pixel snake eats my GitHub contribution squares. The scoreboard tracks contributions, active days, best streak and peak day over the past year.](https://raw.githubusercontent.com/AyushKumar-FSD/AyushKumar-FSD/activity/snake.svg)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AyushKumar-FSD/AyushKumar-FSD/activity/snake.svg" width="576" alt="A pixel snake eats my GitHub contribution squares. The scoreboard tracks contributions, active days, best streak and peak day over the past year.">
+</p>
 
 <div align="center">
-  <p><img src="https://raw.githubusercontent.com/AyushKumar-FSD/AyushKumar-FSD/activity/platform.svg" alt="Midnight Metro, a daily two-stage puzzle. Find the platform number by reading the five bits. A text version is linked below."></p>
+  <p><img src="https://raw.githubusercontent.com/AyushKumar-FSD/AyushKumar-FSD/activity/platform.svg" width="576" alt="Midnight Metro, a daily two-stage puzzle. Find the platform number by reading the five bits. A text version is linked below."></p>
 
   <details>
-    <summary><strong>Check the platform and board the train</strong></summary>
-    <p>Add the numbers under the lit tiles to get the platform.</p>
-    <p><img src="https://raw.githubusercontent.com/AyushKumar-FSD/AyushKumar-FSD/activity/route.svg" alt="Platform answer and route map. Find the quickest trip from A to D. The lines run both ways."></p>
+    <summary><kbd>&nbsp;01 &nbsp;│&nbsp; Show platform&nbsp;</kbd></summary>
+    <p>Add the values under the lit tiles.</p>
+    <p><img src="https://raw.githubusercontent.com/AyushKumar-FSD/AyushKumar-FSD/activity/route.svg" width="576" alt="Platform answer and route map. Find the quickest trip from A to D. The lines run both ways."></p>
     <details>
-      <summary><strong>Reveal the fastest route</strong></summary>
-      <p><img src="https://raw.githubusercontent.com/AyushKumar-FSD/AyushKumar-FSD/activity/home.svg" alt="The cat arrives home. The fastest route and travel time are also in the text version."></p>
-      <p>There are four routes. Two go through both B and C. An extra stop can save time.</p>
+      <summary><kbd>&nbsp;02 &nbsp;│&nbsp; Fastest route&nbsp;</kbd></summary>
+      <br>
+      <p><img src="https://raw.githubusercontent.com/AyushKumar-FSD/AyushKumar-FSD/activity/home.svg" width="576" alt="The cat arrives home. The fastest route and travel time are also in the text version."></p>
+      <p>A detour through B–C can save time.</p>
     </details>
   </details>
 
-  <p>A new trip every day · <a href="https://github.com/AyushKumar-FSD/AyushKumar-FSD/blob/activity/midnight-metro.md">Play in text mode</a></p>
-</div>
+  <p><sub>A new trip every day · <a href="https://github.com/AyushKumar-FSD/AyushKumar-FSD/blob/activity/midnight-metro.md">Play in text mode</a></sub></p>
 
-<div align="center">
-<details>
-  <summary><strong>Pet the rooftop cat</strong></summary>
-
-  <img src="assets/cat.svg" width="560" alt="A happy cat at a keyboard says “I fixed your bug. It was delicious.”">
-</details>
+  <details>
+    <summary><kbd>&nbsp;♥ &nbsp;│&nbsp; Pet the cat&nbsp;</kbd></summary>
+    <br>
+    <p><img src="assets/cat.svg" width="360" alt="A happy cat at a keyboard says “I fixed your bug. It was delicious.”"></p>
+  </details>
 </div>

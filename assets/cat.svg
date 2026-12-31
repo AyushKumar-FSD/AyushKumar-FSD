@@ -40,8 +40,8 @@
     <path fill="#292347" d="M69 61h13v3h3v7H66v-7h3z"/>
     <path fill="#fff0d7" d="M117 10h218v4h4v39h-4v4H117v-4h-4V42h-12v-3h4v-3h4v-3h4V14h4z"/>
   </g>
-  <g font-family="Consolas,'Liberation Mono',monospace" font-size="16" font-weight="bold" text-anchor="middle" fill="#291c46">
-    <text x="226" y="30">I fixed your bug.</text>
-    <text x="226" y="48">It was delicious.</text>
+  <g font-family="Consolas,'Liberation Mono',monospace" font-size="13" text-anchor="middle" fill="#291c46">
+    <text x="226" y="29">I fixed your bug.</text>
+    <text x="226" y="46">It was delicious.</text>
   </g>
 </svg>

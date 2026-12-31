@@ -39,8 +39,8 @@ def render(day, dest):
         (dest / (name + ".svg")).write_text(Template(source).substitute(stamp=stamp, **data), encoding="utf-8")
 
     lights = "".join(
-        f'<g transform="translate({389 + 107*i} 167)"><use xlink:href="#bit{bit}"/>'
-        f'<text y="95" fill="#d4c8ff" font-size="29">{value}</text></g>'
+        f'<g transform="translate({389 + 107*i} 174)"><use xlink:href="#bit{bit}" transform="scale(.86)"/>'
+        f'<text y="78" fill="#d4c8ff">{value}</text></g>'
         for i, (bit, value) in enumerate(zip(bits, values))
     )
     artwork("platform", lights=lights, bits=bits)
@@ -48,27 +48,27 @@ def render(day, dest):
     artwork("home", journey=journey, cost=cost)
 
     links = "\n".join(f"- {a} to {b} takes {n} min" for (a, b), n in edges.items())
-    text = f"""# Midnight Metro · {stamp}
+    text = f"""### Midnight Metro · {stamp}
 
-## 1. Find the platform
+**1. Find the platform**
 
 Read the five bits from left to right. What decimal number do they represent?
 
 `{bits}` · The places are worth 16, 8, 4, 2 and 1.
 
 <details>
-<summary>Check the platform and board the train</summary>
+<summary><kbd>&nbsp;01 &nbsp;│&nbsp; Show platform&nbsp;</kbd></summary>
 
 **Platform {platform}**. Add the places marked 1. {addition} = {platform}.
 
-## 2. Find the quickest route from A to D
+**2. Find the quickest route from A to D**
 
 Each line runs both ways. Travel times are in minutes.
 
 {links}
 
 <details>
-<summary>Check the route</summary>
+<summary><kbd>&nbsp;02 &nbsp;│&nbsp; Fastest route&nbsp;</kbd></summary>
 
 **{journey}** takes {cost}. Compare the total time for all four possible routes, including the two that use the B–C transfer.
 

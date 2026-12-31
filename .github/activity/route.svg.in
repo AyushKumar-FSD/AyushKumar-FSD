@@ -5,7 +5,13 @@
     <path id="time" fill="#272246" stroke="#9384bc" stroke-width="2" d="M-22-20h44v40h-44z"/>
     <g id="station"><circle r="32" fill="#151330" stroke="#fdf1d5" stroke-width="6"/></g>
     <style>
-      text{fill:#fff3dc;font-family:Consolas,'Liberation Mono',monospace;font-weight:bold;font-size:30px}
+      text{fill:#fff3dc;font-family:Consolas,'Liberation Mono',monospace;font-weight:bold;font-size:23px}
+      .units{font:20px Arial,Helvetica,sans-serif;fill:#d8d0f6}
+      .meta{font-size:20px}
+      @media (max-width:440px) {
+        text{font-size:28px}
+        .units,.meta{font-size:25px}
+      }
       .signal{opacity:.8}
       @media (prefers-reduced-motion:no-preference){.signal{animation:pulse 2.5s ease-out infinite}}
       @keyframes pulse{to{transform:scale(1.55);opacity:0}}
@@ -14,11 +20,11 @@
   <rect width="900" height="390" rx="10" fill="#181630"/>
   <path fill="#322953" d="M0 10h10V0h880v10h10v57H0z"/>
   <path fill="#97f9cf" d="M24 32h7v7h6v-7h6v-6h6v-6h7v12h-6v6h-6v6h-7v6h-6v-6h-7z"/>
-  <text x="71" y="45" style="fill:#97f9cf">Platform $platform</text>
-  <text x="316" y="45">$addition = $platform</text>
-  <text x="865" y="44" text-anchor="end" style="font-size:25px;fill:#e6d8ff">$stamp</text>
-  <text x="28" y="110" style="font-size:32px">Fastest route from A to D?</text>
-  <text x="865" y="107" text-anchor="end" style="font-size:25px;fill:#96f7dc">02 / 02</text>
+  <text x="71" y="43" style="fill:#97f9cf">Platform $platform</text>
+  <text x="450" y="43" text-anchor="middle">$addition = $platform</text>
+  <text x="865" y="43" text-anchor="end" class="meta" style="fill:#e6d8ff">$stamp</text>
+  <text x="28" y="109">Fastest route from A to D?</text>
+  <text x="865" y="107" text-anchor="end" class="meta" style="fill:#96f7dc">02 / 02</text>
   <rect y="121" width="900" height="269" fill="url(#dots)"/>
   <g fill="none" stroke-width="10" stroke-linejoin="round">
     <path stroke="#ffb577" d="M95 251h55l85-85h430l85 85h55"/>
@@ -26,16 +32,16 @@
     <path stroke="#b295ff" d="M450 166v170"/>
   </g>
   <g text-anchor="middle">
-    <g transform="translate(95 251)"><circle class="signal" r="35" stroke="#98ffe6" stroke-width="5" fill="none"/><use xlink:href="#station"/><text y="11">A</text></g>
-    <g transform="translate(450 166)"><use xlink:href="#station"/><text y="11">B</text></g>
-    <g transform="translate(450 336)"><use xlink:href="#station"/><text y="11">C</text></g>
-    <g transform="translate(805 251)"><use xlink:href="#station"/><text y="11">D</text></g>
-    <g transform="translate(308 166)"><use xlink:href="#time"/><text y="10">$AB</text></g>
-    <g transform="translate(592 166)"><use xlink:href="#time"/><text y="10">$BD</text></g>
-    <g transform="translate(308 336)"><use xlink:href="#time"/><text y="10">$AC</text></g>
-    <g transform="translate(592 336)"><use xlink:href="#time"/><text y="10">$CD</text></g>
-    <g transform="translate(450 251)"><use xlink:href="#time"/><text y="10">$BC</text></g>
-    <text x="221" y="261" style="font:25px Arial,sans-serif;fill:#d8d0f6">Minutes</text>
-    <text x="648" y="261" style="font:25px Arial,sans-serif;fill:#d8d0f6">Both ways</text>
+    <g transform="translate(95 251)"><circle class="signal" r="35" stroke="#98ffe6" stroke-width="5" fill="none"/><use xlink:href="#station"/><text y="8">A</text></g>
+    <g transform="translate(450 166)"><use xlink:href="#station"/><text y="8">B</text></g>
+    <g transform="translate(450 336)"><use xlink:href="#station"/><text y="8">C</text></g>
+    <g transform="translate(805 251)"><use xlink:href="#station"/><text y="8">D</text></g>
+    <g transform="translate(308 166)"><use xlink:href="#time"/><text y="8">$AB</text></g>
+    <g transform="translate(592 166)"><use xlink:href="#time"/><text y="8">$BD</text></g>
+    <g transform="translate(308 336)"><use xlink:href="#time"/><text y="8">$AC</text></g>
+    <g transform="translate(592 336)"><use xlink:href="#time"/><text y="8">$CD</text></g>
+    <g transform="translate(450 251)"><use xlink:href="#time"/><text y="8">$BC</text></g>
+    <text x="221" y="259" class="units">Minutes</text>
+    <text x="648" y="259" class="units">Both ways</text>
   </g>
 </svg>

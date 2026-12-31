@@ -18,15 +18,24 @@
     <g id="bit0">
       <rect x="-44" y="-47" width="88" height="98" rx="8" fill="#100e28"/>
       <rect x="-42" y="-45" width="84" height="89" rx="6" fill="#332f56" stroke="#615783" stroke-width="2"/>
-      <path fill="#b4accf" fill-rule="evenodd" d="M-13-25h26v5h6v39h-6v5h-26v-5h-6v-39h6zM-8-15v29H8v-29z"/>
+      <path fill="#b4accf" transform="scale(.6)" fill-rule="evenodd" d="M-13-25h26v5h6v39h-6v5h-26v-5h-6v-39h6zM-8-15v29H8v-29z"/>
     </g>
     <g id="bit1">
       <rect x="-44" y="-47" width="88" height="98" rx="8" fill="#a0517e"/>
       <rect x="-42" y="-45" width="84" height="89" rx="6" fill="#ffd488" stroke="#fff1c1" stroke-width="3"/>
-      <path fill="#342149" d="M-6-25H7v39h11v10h-36V14h12V-9h-10v-8h6v-4h4z"/>
+      <path fill="#342149" transform="scale(.6)" d="M-6-25H7v39h11v10h-36V14h12V-9h-10v-8h6v-4h4z"/>
     </g>
     <style>
       text{font-family:Consolas,'Liberation Mono',monospace;font-weight:bold}
+      .prompt{font:22px Arial,Helvetica,sans-serif;fill:#efebff}
+      .values text{font-size:21px}
+      @media (max-width:440px) {
+        .stamp{font-size:9px}
+        .heading{font-size:32px}
+        .stage{font-size:25px}
+        .prompt{font-size:27px}
+        .values text{font-size:28px}
+      }
       @media (prefers-reduced-motion:no-preference) {
         .rain{animation:fall 1.4s linear infinite}
         .lights{animation:glow 2s ease-in-out infinite alternate}
@@ -66,12 +75,12 @@
       <path fill="#ff95ac" d="M49 56h2v1h-2z"/>
     </g>
     <path fill="none" stroke="#201c49" d="M0 16Q28 12 50 0M0 21Q33 12 59 0M9 8Q58 25 103 2"/>
-    <text x="50" y="38.6" font-size="8.7" text-anchor="middle" fill="#ffcf80">$stamp</text>
+    <text x="50" y="38.6" font-size="7" class="stamp" text-anchor="middle" fill="#ffcf80">$stamp</text>
     <path class="rain" fill="url(#rain)" opacity=".35" d="M0-100h130v204H0z"/>
   </g>
   <path stroke="#9c87cb" stroke-width="3" stroke-dasharray="8 9" d="M315 8v284"/>
-  <text x="348" y="55" fill="#ffeccb" font-size="40">Midnight Metro</text>
-  <text x="866" y="53" fill="#96f7dc" text-anchor="end" font-size="25">01 / 02</text>
-  <text x="349" y="95" fill="#efebff" font-size="26" style="font-family:Arial,Helvetica,sans-serif">Decode the binary platform number.</text>
-  <g text-anchor="middle">$lights</g>
+  <text x="348" y="55" fill="#ffeccb" class="heading" font-size="26">Midnight Metro</text>
+  <text x="866" y="53" fill="#96f7dc" class="stage" text-anchor="end" font-size="20">01 / 02</text>
+  <text x="349" y="95" class="prompt">Decode the binary platform number.</text>
+  <g class="values" text-anchor="middle">$lights</g>
 </svg>
