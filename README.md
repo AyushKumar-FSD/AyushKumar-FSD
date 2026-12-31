@@ -8,13 +8,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/tools.svg" width="456" alt="My tools include TypeScript, Python, React, Node.js, PostgreSQL and Docker.">
+  <img src="assets/tools.svg?v=grid" width="100%" height="66" alt="My tools include TypeScript, Python, React, Node.js, PostgreSQL and Docker.">
 </p>
 
 <p align="center">
-  <a href="https://github.com/AyushKumar-FSD?tab=repositories"><img src="assets/repositories.svg" width="102" alt="Repositories"></a>
-  <a href="https://www.linkedin.com/in/ayushkumar-fsd"><img src="assets/linkedin.svg" width="78" alt="LinkedIn"></a>
-  <a href="https://www.instagram.com/ayushinwonderland/"><img src="assets/instagram.svg" width="88" alt="Instagram"></a>
+  <a href="https://github.com/AyushKumar-FSD?tab=repositories"><img src="assets/repositories.svg?v=grid" width="33.33%" height="36" alt="Repositories"></a><a
+     href="https://www.linkedin.com/in/ayushkumar-fsd"><img src="assets/linkedin.svg?v=grid" width="33.33%" height="36" alt="LinkedIn"></a><a
+     href="https://www.instagram.com/ayushinwonderland/"><img src="assets/instagram.svg?v=grid" width="33.33%" height="36" alt="Instagram"></a>
 </p>
 
 <p align="center">
