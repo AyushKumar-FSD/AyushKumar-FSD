@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 32" width="144" height="32" role="img" aria-labelledby="title">
+  <title id="title">Fastest route</title>
+  <defs>
+    <linearGradient id="night" x2=".2" y2="1">
+      <stop stop-color="#302952"/><stop offset="1" stop-color="#1a1839"/>
+    </linearGradient>
+  </defs>
+  <g shape-rendering="crispEdges">
+    <path fill="#100e27" d="M5 0H139v2h3v3h2v22h-2v3h-3v2H5v-2H2v-3H0V5h2V2h3z"/>
+    <path fill="url(#night)" d="M5 1H139v3h2v22h-2v3H5v-3H3V4h2z"/>
+    <path fill="#5cb6ff" d="M5 0H139v2H5z"/>
+  </g>
+  <g transform="translate(22 7)" shape-rendering="crispEdges">
+    <path fill="#68c8ff" d="M3 11h4V3h6v2H9v8H3z"/>
+    <path fill="#95f5df" d="M11 0h5v7h-5V6H9V1h2zM1 9h5v1h1v5H6v1H1v-1H0v-5h1z"/>
+    <path fill="#242047" d="M11 2h3v3h-3zM2 11h3v3H2z"/>
+  </g>
+  <text x="46" y="20" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="600" fill="#fff5e8">Fastest route</text>
+</svg>

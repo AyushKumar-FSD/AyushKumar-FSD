@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 32" width="144" height="32" role="img" aria-labelledby="title">
+  <title id="title">Pet the cat</title>
+  <defs>
+    <linearGradient id="night" x2=".2" y2="1">
+      <stop stop-color="#302952"/><stop offset="1" stop-color="#1a1839"/>
+    </linearGradient>
+  </defs>
+  <g shape-rendering="crispEdges">
+    <path fill="#100e27" d="M5 0H139v2h3v3h2v22h-2v3h-3v2H5v-2H2v-3H0V5h2V2h3z"/>
+    <path fill="url(#night)" d="M5 1H139v3h2v22h-2v3H5v-3H3V4h2z"/>
+    <path fill="#ff81a1" d="M5 0H139v2H5z"/>
+  </g>
+  <g transform="translate(29 7)" shape-rendering="crispEdges">
+    <path fill="#ffa1b6" d="M0 1h2v1h2v2h8V2h2V1h2v12h-2v2H2v-2H0z"/>
+    <path fill="#211b3e" d="M2 5h12v7h-2v1H4v-1H2z"/>
+    <path fill="#ffe696" d="M4 7h2v3H4zm6 0h2v3h-2z"/>
+    <path fill="#ff81a1" d="M7 10h2v2H7z"/>
+  </g>
+  <text x="53" y="20" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="600" fill="#fff5e8">Pet the cat</text>
+</svg>
