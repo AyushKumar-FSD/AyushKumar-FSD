@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 324" width="1200" height="324" role="img" aria-labelledby="title">
+  <title id="title">Ayush Kumar · Full-stack developer</title>
+  <defs>
+    <radialGradient id="sky" cx="76%" cy="60%" r="70%">
+      <stop stop-color="#192d56"/>
+      <stop offset=".55" stop-color="#101933"/>
+      <stop offset="1" stop-color="#0b1124"/>
+    </radialGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#6dfde2"/>
+      <stop offset=".48" stop-color="#84ceff"/>
+      <stop offset="1" stop-color="#ac8aff"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".8" y2="1">
+      <stop stop-color="#b1fffd" stop-opacity=".24"/>
+      <stop offset=".52" stop-color="#273860" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#121529" stop-opacity=".74"/>
+    </linearGradient>
+    <linearGradient id="rim">
+      <stop stop-color="#fff" stop-opacity=".8"/>
+      <stop offset=".04" stop-color="#fff" stop-opacity=".1"/>
+      <stop offset=".45" stop-color="#fff" stop-opacity=".45"/>
+      <stop offset=".51" stop-color="#090e24" stop-opacity=".4"/>
+      <stop offset=".94" stop-color="#090e24" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".42"/>
+    </linearGradient>
+    <pattern id="dots" patternUnits="userSpaceOnUse" width="42" height="24">
+      <circle cx="2" cy="2" r="1.25" fill="#8da9e9"/>
+      <circle cx="23" cy="14" r="1.25" fill="#8da9e9"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop offset=".37" stop-color="#000"/>
+      <stop offset=".65" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="right"><rect width="1200" height="324" fill="url(#fade)"/></mask>
+    <filter id="glow" x="-50%" y="-100%" width="200%" height="300%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <path id="face" d="M-137 -7 -14 -73Q0 -80 14 -73L137 -7Q151 0 137 7L14 73Q0 80 -14 73L-137 7Q-151 0 -137 -7Z"/>
+    <path id="lip" d="M-144 0Q-144 3.5 -137 7L-14 73Q0 80 14 73L137 7Q144 3.5 144 0V12Q144 15.5 137 19L14 85Q0 92 -14 85L-137 19Q-144 15.5 -144 12Z"/>
+    <g id="layer" stroke="currentColor" stroke-width="1.8">
+      <use xlink:href="#face" y="10" fill="currentColor" opacity=".32" filter="url(#glow)"/>
+      <use xlink:href="#lip" fill="currentColor" fill-opacity=".45"/>
+      <use xlink:href="#lip" fill="url(#rim)"/>
+      <use xlink:href="#face" fill="#11203b" fill-opacity=".82"/>
+      <use xlink:href="#face" fill="url(#glass)"/>
+      <use xlink:href="#face" fill="none" transform="scale(.91)" opacity=".4" stroke-width="1.2"/>
+      <path d="M-136 6.5 -14 72Q0 79 14 72L136 6.5" stroke="#fff" stroke-width="1.3" fill="none" opacity=".74"/>
+      <path d="M97 35l7 -3.8m6 -3.2 7 -3.8m6 -3.2 7 -3.8" stroke="#efffff" stroke-linecap="round" stroke-width="3.6"/>
+    </g>
+    <path id="traces" d="M562 342 716 254V214L835 146M669 342 788 274V230L881 177M919 220 1028 282H1102L1210 344M1012 178 1117 118V87L1214 32M964 145 1054 94V57L1185 -18M974 163 1093 231H1141L1220 186M623 -20 759 58V99L839 145M551 50 642 102H694L847 189"/>
+    <clipPath id="frame"><rect width="1200" height="324" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="324" fill="url(#sky)"/>
+    <rect width="1200" height="324" mask="url(#right)" fill="url(#dots)" opacity=".33"/>
+    <g fill="none" stroke="url(#edge)" mask="url(#right)">
+      <use xlink:href="#traces" stroke-width="1.5" opacity=".32"/>
+      <use xlink:href="#traces" stroke-dasharray="3 5 35 377" stroke-width="3" stroke-linecap="round"/>
+      <path d="M618 154 906 -10 1194 154 906 318Z" stroke-dasharray="5 6" opacity=".29"/>
+    </g>
+    <g fill="#87ffeb">
+      <circle cx="716" cy="254" r="4"/><circle cx="759" cy="58" r="4"/>
+    </g>
+    <g fill="#bbacff">
+      <circle cx="1117" cy="118" r="4"/><circle cx="1102" cy="282" r="4"/>
+    </g>
+    <g transform="translate(906 97)">
+      <use xlink:href="#layer" y="118" color="#aa82ff"/>
+      <use xlink:href="#layer" y="59" color="#64baff"/>
+      <use xlink:href="#layer" color="#5bfce1"/>
+      <g transform="matrix(1 .535 -1 .535 0 0)" fill="none" stroke-linejoin="round" stroke-linecap="round">
+        <defs><path id="ak" d="M-43 19 -26 -19 -9 19M-36 6H-16M3 -19V19M4 4 33 -19M15 -5 37 19"/></defs>
+        <use xlink:href="#ak" stroke="#50ffe5" stroke-width="14" filter="url(#glow)"/>
+        <use xlink:href="#ak" stroke="#d6fffa" stroke-width="8.5"/>
+      </g>
+    </g>
+    <text x="66" y="163" fill="#f6f9ff" font-family="Arial,Helvetica,sans-serif" font-size="98" font-weight="700" letter-spacing="-4">Ayush Kumar</text>
+    <path d="M74 207 86 218 74 229M93 230H110" stroke="#60f5d6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <text x="132" y="230" fill="#99f8e6" font-family="Consolas,'Liberation Mono',monospace" font-size="36">Full-stack developer</text>
+  </g>
+</svg>

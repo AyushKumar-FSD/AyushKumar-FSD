@@ -1,27 +1,32 @@
-# 💫 About Me:
-🔭 I’m currently working on improving my programming skills and building small projects  <br>👯 I’m looking to collaborate on beginner-friendly open-source projects and team-based coding work  <br>🤝 I’m looking for help with learning advanced concepts in data structures and algorithms  <br>🌱 I’m currently learning core Computer Science subjects, problem-solving, and new technologies  <br>💬 Ask me about C/Java/Python basics, DSA fundamentals, and college projects  <br>⚡ Fun fact: I enjoy debugging code more than writing it 😄<br>
+![Ayush Kumar · Full-stack developer](assets/ayush.svg)
 
+I build web apps and tools with TypeScript and Python. I like tracking down bugs, especially when they take me from the interface all the way to the database.
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ayushinwonderland) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in//in/ayushkumar1011) 
+## Selected projects
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=flat&logo=r&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ayush-1234-kr&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ayush-1234-kr&theme=github_dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ayush-1234-kr&theme=github_dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+**[EventProof](https://github.com/AyushKumar-FSD/EventProof)** · [Compare handlers ↗](https://ayushkumar-fsd.github.io/EventProof/#guide)<br>
+Send a payment confirmation twice and compare the orders each webhook handler creates.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ayush-1234-kr&theme=dark&no-frame=false&no-bg=true&margin-w=4)
+**[TruthSync](https://github.com/AyushKumar-FSD/TruthSync)** · [Check an answer ↗](https://truthsync-demo.onrender.com/)<br>
+When a policy changes, see which AI answers need updating and which passages explain why.
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+**[Erasure](https://github.com/AyushKumar-FSD/Erasure)** · [Preview a deletion ↗](https://erasure-demo.onrender.com/)<br>
+Trace a customer’s data across PostgreSQL tables and preview what a deletion request would change.
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ayush-1234-kr&limit=5&theme=dark&combine_all_yearly_contributions=true)
+**[Exam Seat Finder](https://github.com/AyushKumar-FSD/Exam-Seat-Finder)** · [Find a desk ↗](https://ayushkumar-fsd.github.io/Exam-Seat-Finder/)<br>
+Plan seating for an exam, find a desk on the hall map and verify a student’s QR slip at the door.
+
+<details>
+<summary><strong>One payment, two orders?</strong> A debugging example from EventProof</summary>
+
+A customer pays ₹1,000 once. The gateway sends the same confirmation twice. Both requests return `200 OK`.
+
+The first handler creates **two orders**, one per delivery. The second records the event ID and creates the order in the same transaction. It recognizes the retry and leaves the customer with **one order**.
+
+In a [larger test with 100 simulated payments](https://github.com/AyushKumar-FSD/EventProof/blob/main/docs/benchmarking.md#what-delivery-success-missed), each confirmation arrived four times. Both handlers accepted all 400 requests. One created **400 orders** and the other created **100**.
+
+</details>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=ayush-1234-kr&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[LinkedIn](https://www.linkedin.com/in/ayushkumar-fsd) · [Instagram](https://www.instagram.com/ayushinwonderland/) · [All repositories](https://github.com/AyushKumar-FSD?tab=repositories)
