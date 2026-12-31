@@ -1,0 +1,56 @@
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/activity/**
+      - .github/workflows/activity.yml
+
+permissions:
+  contents: write
+
+concurrency: contribution-snake
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Draw the public contribution calendar
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api graphql -f login="$GITHUB_REPOSITORY_OWNER" -f query='
+            query($login: String!) {
+              user(login: $login) {
+                contributionsCollection {
+                  contributionCalendar {
+                    weeks { contributionDays { date contributionCount contributionLevel } }
+                  }
+                }
+              }
+            }' --jq '[.data.user.contributionsCollection.contributionCalendar.weeks[].contributionDays[]]' |
+            python3 .github/activity/draw.py > "$RUNNER_TEMP/snake.svg"
+      - name: Publish only the artwork on the activity branch
+        run: |
+          if git ls-remote --exit-code origin refs/heads/activity; then
+            git fetch --depth=1 origin activity
+            git switch -c activity FETCH_HEAD
+          else
+            git switch --orphan activity
+          fi
+          cp "$RUNNER_TEMP/snake.svg" snake.svg
+          git add snake.svg
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m "Refresh contribution snake" -- snake.svg
+            git push origin HEAD:activity
+          fi
