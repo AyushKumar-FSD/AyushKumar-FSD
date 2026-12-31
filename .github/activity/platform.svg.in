@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1350" height="450" viewBox="0 0 900 300" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1350" height="396" viewBox="0 12 900 264" role="img" aria-labelledby="title">
   <title id="title">Midnight Metro · $stamp · Which platform is binary $bits? The places are worth 16, 8, 4, 2 and 1.</title>
   <defs>
     <linearGradient id="sky" x2="0" y2="1">
@@ -14,7 +14,7 @@
     <pattern id="rain" width="23" height="32" patternUnits="userSpaceOnUse">
       <path stroke="#eee6ff" stroke-width=".55" d="M8 4l-2 7m15 8-1 4"/>
     </pattern>
-    <clipPath id="scene"><path d="M4 0h96v100H4v-2H2v-2H0V4h2V2h2z"/></clipPath>
+    <clipPath id="scene"><path d="M4 4h96v88H4v-2H2v-2H0V8h2V6h2z"/></clipPath>
     <g id="bit0">
       <rect x="-44" y="-47" width="88" height="98" rx="8" fill="#100e28"/>
       <rect x="-42" y="-45" width="84" height="89" rx="6" fill="#332f56" stroke="#615783" stroke-width="2"/>
@@ -49,7 +49,7 @@
       @keyframes blink{90%{opacity:0}94%{opacity:1}}
     </style>
   </defs>
-  <path fill="url(#screen)" d="M266 0h622v6h6v6h6v276h-6v6h-6v6H266z"/>
+  <path fill="url(#screen)" d="M266 12h622v6h6v6h6v240h-6v6h-6v6H266z"/>
   <g transform="scale(3)" clip-path="url(#scene)">
     <g shape-rendering="crispEdges">
       <rect width="100" height="100" fill="url(#sky)"/>
@@ -81,7 +81,7 @@
     <text x="50" y="38.6" font-size="7" class="stamp" text-anchor="middle" fill="#ffcf80">$stamp</text>
     <path class="rain" fill="url(#rain)" opacity=".35" d="M0-100h130v204H0z"/>
   </g>
-  <path stroke="#9c87cb" stroke-width="3" stroke-dasharray="8 9" d="M315 8v284"/>
+  <path stroke="#9c87cb" stroke-width="3" stroke-dasharray="8 9" d="M315 20v248"/>
   <text x="348" y="55" fill="#ffeccb" class="heading" font-size="26">Midnight Metro</text>
   <text x="866" y="53" fill="#96f7dc" class="stage" text-anchor="end" font-size="20">01 / 02</text>
   <text x="349" y="95" class="prompt">Decode the binary platform number.</text>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1350" height="285" viewBox="0 0 900 190" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1350" height="249" viewBox="0 0 900 166" role="img" aria-labelledby="title">
   <title id="title">Home · $stamp. Fastest route $journey. $cost.</title>
   <defs>
     <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#212152"/><stop offset="1" stop-color="#bc547f"/></linearGradient>
@@ -16,7 +16,7 @@
       @keyframes pop{0%{transform:scale(.15);opacity:0}20%{opacity:1}85%,100%{transform:scale(1.4);opacity:0}}
     </style>
   </defs>
-  <rect width="900" height="190" rx="10" fill="#201d40"/>
+  <rect width="900" height="166" rx="10" fill="#201d40"/>
   <g transform="scale(5)" shape-rendering="crispEdges">
     <rect width="56" height="38" fill="url(#dusk)"/>
     <g transform="translate(13 13)" color="#ffe79d"><use class="firework" xlink:href="#burst"/></g>
@@ -27,8 +27,8 @@
     <path fill="#ffd289" d="M23 21h2v2h-2zM31 21h2v2h-2zM27 29h3v3h-3z"/>
     <path fill="#ff849b" d="M21 27h15v2H21zM27 24h2v1h-2z"/>
   </g>
-  <text x="320" y="49" class="meta" style="fill:#8ef3d5">HOME SAFE</text>
-  <text x="863" y="49" text-anchor="end" class="meta" style="fill:#b5a1e6">$stamp</text>
-  <text x="320" y="101">$journey</text>
-  <text x="320" y="146" style="fill:#ffcc84">$cost</text>
+  <text x="320" y="42" class="meta" style="fill:#8ef3d5">HOME SAFE</text>
+  <text x="863" y="42" text-anchor="end" class="meta" style="fill:#b5a1e6">$stamp</text>
+  <text x="320" y="88">$journey</text>
+  <text x="320" y="130" style="fill:#ffcc84">$cost</text>
 </svg>
