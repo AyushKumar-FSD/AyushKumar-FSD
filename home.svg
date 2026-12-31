@@ -6,6 +6,8 @@
     <style>
       text{font:bold 24px Consolas,'Liberation Mono',monospace;fill:#fff2d7}
       .meta{font-size:20px}
+      text{transform-box:fill-box;transform-origin:left center;scale:min(1,tan(atan2(576px,100vw)))}
+      [text-anchor="end"]{transform-origin:right center}
       @media (max-width:440px) {text{font-size:28px}.meta{font-size:25px}}
       @media (prefers-reduced-motion:no-preference) {
         .firework{animation:pop 2.6s steps(10) infinite}

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 310" width="900" height="310" role="img" aria-labelledby="title">
-  <title id="title">Contribution snake · Past year · 226 contributions on 32 active days · Best streak 10 days · Peak day 60 contributions</title>
+  <title id="title">Contribution snake · Past year · 227 contributions on 32 active days · Best streak 10 days · Peak day 60 contributions</title>
   <defs>
     <linearGradient id="sky" x2="1" y2=".6">
       <stop stop-color="#111331"/><stop offset=".7" stop-color="#27204c"/><stop offset="1" stop-color="#49265c"/>
@@ -17,6 +17,10 @@
     <style>
       text {font-family:Consolas,'Liberation Mono',monospace;font-weight:bold;fill:#fff2dd}
       .labels text {font:20px Arial,Helvetica,sans-serif;fill:#e2dafa}
+      /* Cap the lettering at the size it had on a 576px card. */
+      text {transform-box:fill-box;transform-origin:center;scale:min(1,tan(atan2(576px,100vw)))}
+      .heading {transform-origin:left center}
+      .period {transform-origin:right center}
       @media (max-width:440px) {
         .labels text {font-size:25px}
         .scores text, .heading {font-size:30px}
@@ -218,7 +222,7 @@
     <path fill="#ba9dff" fill-rule="evenodd" transform="translate(734 218) scale(2)" d="M3 0h10v2h3v5h-2v1h-3v2H9v2h4v2H3v-2h4v-2H5V8H2V7H0V2h3zM2 4v2h2V4zM12 4v2h2V4z"/>
   </g>
   <g class="scores" font-size="25" text-anchor="middle">
-    <text x="137" y="241">226</text><text x="359" y="241">32</text>
+    <text x="137" y="241">227</text><text x="359" y="241">32</text>
     <text x="587" y="241">10d</text><text x="810" y="241">60</text>
   </g>
   <g class="labels" text-anchor="middle">
