@@ -1,17 +1,17 @@
-# Midnight Metro · 31 DEC
+### Midnight Metro · 31 DEC
 
-## 1. Find the platform
+**1. Find the platform**
 
 Read the five bits from left to right. What decimal number do they represent?
 
 `01010` · The places are worth 16, 8, 4, 2 and 1.
 
 <details>
-<summary>Check the platform and board the train</summary>
+<summary><kbd>&nbsp;01 &nbsp;│&nbsp; Show platform&nbsp;</kbd></summary>
 
 **Platform 10**. Add the places marked 1. 8 + 2 = 10.
 
-## 2. Find the quickest route from A to D
+**2. Find the quickest route from A to D**
 
 Each line runs both ways. Travel times are in minutes.
 
@@ -22,7 +22,7 @@ Each line runs both ways. Travel times are in minutes.
 - B to C takes 7 min
 
 <details>
-<summary>Check the route</summary>
+<summary><kbd>&nbsp;02 &nbsp;│&nbsp; Fastest route&nbsp;</kbd></summary>
 
 **A → C → D** takes 7 + 3 = 10 min. Compare the total time for all four possible routes, including the two that use the B–C transfer.
 

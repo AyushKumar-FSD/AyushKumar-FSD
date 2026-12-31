@@ -4,7 +4,9 @@
     <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#212152"/><stop offset="1" stop-color="#bc547f"/></linearGradient>
     <path id="burst" fill="currentColor" d="M-1-9h2v4h-2zM-1 5h2v4h-2zM-9-1h4v2h-4zM5-1h4v2H5zM-7-7h2v2h-2zM5-7h2v2H5zM5 5h2v2H5zM-7 5h2v2h-2z"/>
     <style>
-      text{font:bold 36px Consolas,'Liberation Mono',monospace;fill:#fff2d7}
+      text{font:bold 24px Consolas,'Liberation Mono',monospace;fill:#fff2d7}
+      .meta{font-size:20px}
+      @media (max-width:440px) {text{font-size:28px}.meta{font-size:25px}}
       @media (prefers-reduced-motion:no-preference) {
         .firework{animation:pop 2.6s steps(10) infinite}
         .second{animation-delay:-1.3s}
@@ -23,8 +25,8 @@
     <path fill="#ffd289" d="M23 21h2v2h-2zM31 21h2v2h-2zM27 29h3v3h-3z"/>
     <path fill="#ff849b" d="M21 27h15v2H21zM27 24h2v1h-2z"/>
   </g>
-  <text x="316" y="45" style="font-size:26px;fill:#8ef3d5">HOME SAFE</text>
-  <text x="863" y="45" text-anchor="end" style="font-size:24px;fill:#b5a1e6">31 DEC</text>
-  <text x="316" y="100">A → C → D</text>
-  <text x="316" y="155" style="fill:#ffcc84">7 + 3 = 10 min</text>
+  <text x="320" y="49" class="meta" style="fill:#8ef3d5">HOME SAFE</text>
+  <text x="863" y="49" text-anchor="end" class="meta" style="fill:#b5a1e6">31 DEC</text>
+  <text x="320" y="101">A → C → D</text>
+  <text x="320" y="146" style="fill:#ffcc84">7 + 3 = 10 min</text>
 </svg>
