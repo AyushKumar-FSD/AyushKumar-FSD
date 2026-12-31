@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 310" width="900" height="310" role="img" aria-labelledby="title">
-  <title id="title">Contribution snake · Past year · 227 contributions on 32 active days · Best streak 10 days · Peak day 60 contributions</title>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 272" width="900" height="272" role="img" aria-labelledby="title">
+  <title id="title">Contribution snake · Past year · 228 contributions on 32 active days · Best streak 10 days · Peak day 60 contributions</title>
   <defs>
     <linearGradient id="sky" x2="1" y2=".6">
       <stop stop-color="#111331"/><stop offset=".7" stop-color="#27204c"/><stop offset="1" stop-color="#49265c"/>
@@ -152,19 +152,19 @@
       }
     </style>
   </defs>
-  <path fill="url(#sky)" d="M10 0H890v5h5v5h5v290h-5v5h-5v5H10v-5H5v-5H0V10h5V5h5z"/>
-  <g transform="translate(27 19) scale(1.6)" shape-rendering="crispEdges">
+  <path fill="url(#sky)" d="M10 0H890v5h5v5h5v252h-5v5h-5v5H10v-5H5v-5H0V10h5V5h5z"/>
+  <g transform="translate(27 13) scale(1.6)" shape-rendering="crispEdges">
     <path fill="#a88bff" d="M2 0h16v2h2v10h-2v2h-4v-2h-2v-2H8v2H6v2H2v-2H0V2h2z"/>
     <path fill="#29204e" d="M4 2h2v2h2v2H6v2H4V6H2V4h2z"/>
     <path fill="#ffe1ac" d="M12 5h2v2h-2zM16 3h2v2h-2z"/>
   </g>
-  <text x="74" y="39" font-size="24" class="heading">Contribution snake</text>
-  <text x="773" y="38" font-size="20" class="period" text-anchor="end" letter-spacing="1">PAST YEAR</text>
-  <g transform="translate(794 22) scale(1.25)" fill="#ff8195">
+  <text x="74" y="33" font-size="24" class="heading">Contribution snake</text>
+  <text x="773" y="32" font-size="20" class="period" text-anchor="end" letter-spacing="1">PAST YEAR</text>
+  <g transform="translate(794 16) scale(1.25)" fill="#ff8195">
     <use xlink:href="#heart"/><use xlink:href="#heart" x="23"/><use xlink:href="#heart" x="46"/>
   </g>
-  <rect x="16" y="57" width="868" height="132" rx="5" fill="#10102a" stroke="#554773" stroke-width="2"/>
-  <g transform="translate(26 67)" clip-path="url(#field)">
+  <rect x="16" y="47" width="868" height="132" rx="5" fill="#10102a" stroke="#554773" stroke-width="2"/>
+  <g transform="translate(26 57)" clip-path="url(#field)">
     <rect width="848" height="112" fill="url(#grid)"/>
     <rect class="c2" x="1" y="49" width="13" height="13" rx="2" fill="#dc7cca"/>
     <rect class="c6" x="17" y="1" width="13" height="13" rx="2" fill="#ff8a8c"/>
@@ -176,7 +176,7 @@
     <rect class="c20" x="49" y="1" width="13" height="13" rx="2" fill="#9371ec"/>
     <rect class="c37" x="273" y="49" width="13" height="13" rx="2" fill="#9371ec"/>
     <rect class="c44" x="385" y="49" width="13" height="13" rx="2" fill="#ffce80"/>
-    <rect class="c45" x="401" y="49" width="13" height="13" rx="2" fill="#ff8a8c"/>
+    <rect class="c45" x="401" y="49" width="13" height="13" rx="2" fill="#dc7cca"/>
     <rect class="c46" x="401" y="65" width="13" height="13" rx="2" fill="#dc7cca"/>
     <rect class="c48" x="401" y="97" width="13" height="13" rx="2" fill="#9371ec"/>
     <rect class="c51" x="417" y="65" width="13" height="13" rx="2" fill="#9371ec"/>
@@ -208,25 +208,25 @@
     <rect class="part" x="-7.5" y="-7.5" width="15" height="15" rx="2" fill="hsl(151,80%,71%)" style="animation-delay:115ms"/>
     <g class="part"><use class="face" xlink:href="#head"/></g>
   </g>
-  <path stroke="#655283" stroke-width="2" d="M226 214v70M450 214v70M674 214v70"/>
+  <path stroke="#655283" stroke-width="2" d="M226 195v60M450 195v60M674 195v60"/>
   <g shape-rendering="crispEdges">
-    <path fill="#ffc674" transform="translate(59 218) scale(2)" d="M6 0h3v4h2v2h4v2h-4v2H9v4H6v-4H4V8H0V6h4V4h2z"/>
-    <g transform="translate(289 218) scale(2)">
+    <path fill="#ffc674" transform="translate(59 195) scale(2)" d="M6 0h3v4h2v2h4v2h-4v2H9v4H6v-4H4V8H0V6h4V4h2z"/>
+    <g transform="translate(289 195) scale(2)">
       <path fill="#7debd5" d="M0 2h2V0h2v2h6V0h2v2h2v12H0z"/>
       <path fill="#193857" d="M2 5h10v7H2z"/><path fill="#7debd5" d="M4 7h2v3H4zM8 7h2v3H8z"/>
     </g>
-    <g transform="translate(509 218) scale(2)">
+    <g transform="translate(509 195) scale(2)">
       <path fill="#ff8395" d="M5 0h2v2h2v2h2v3h2V5h1v6h-2v2h-2v2H4v-2H2v-2H0V7h2v2h1V5h2z"/>
       <path fill="#ffd38a" d="M6 7h2v3h2v3H9v2H5v-2H4v-2h2z"/>
     </g>
-    <path fill="#ba9dff" fill-rule="evenodd" transform="translate(734 218) scale(2)" d="M3 0h10v2h3v5h-2v1h-3v2H9v2h4v2H3v-2h4v-2H5V8H2V7H0V2h3zM2 4v2h2V4zM12 4v2h2V4z"/>
+    <path fill="#ba9dff" fill-rule="evenodd" transform="translate(734 195) scale(2)" d="M3 0h10v2h3v5h-2v1h-3v2H9v2h4v2H3v-2h4v-2H5V8H2V7H0V2h3zM2 4v2h2V4zM12 4v2h2V4z"/>
   </g>
   <g class="scores" font-size="25" text-anchor="middle">
-    <text x="137" y="241">227</text><text x="359" y="241">32</text>
-    <text x="587" y="241">10d</text><text x="810" y="241">60</text>
+    <text x="137" y="218">228</text><text x="359" y="218">32</text>
+    <text x="587" y="218">10d</text><text x="810" y="218">60</text>
   </g>
   <g class="labels" text-anchor="middle">
-    <text x="114" y="278">Contributions</text><text x="338" y="278">Active days</text>
-    <text x="562" y="278">Best streak</text><text x="786" y="278">Peak day</text>
+    <text x="114" y="251">Contributions</text><text x="338" y="251">Active days</text>
+    <text x="562" y="251">Best streak</text><text x="786" y="251">Peak day</text>
   </g>
 </svg>
