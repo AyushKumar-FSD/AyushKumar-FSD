@@ -7,6 +7,11 @@
     <path id="heart" fill="#ff8499" d="M-5 0h4v2h2V0h4v2h2v4H5v2H3v2H1v2h-2v-2h-2V8h-2V6h-2V2h2z"/>
     <pattern id="keys" width="6" height="4" patternUnits="userSpaceOnUse"><path fill="#aaa1d9" d="M0 0h5v3H0z"/></pattern>
     <style>
+      .caption {transform-origin:226px 34px;scale:min(1,tan(atan2(360px,100vw)))}
+      @media (min-width:520px) {
+        .caption text:first-child {transform:translate(-9ch,8px)}
+        .caption text:last-child {transform:translate(9ch,-10px)}
+      }
       @media (prefers-reduced-motion: no-preference) {
         .love {animation: float 2.8s steps(18) infinite}
         .later {animation-delay:-1.4s}
@@ -40,7 +45,7 @@
     <path fill="#292347" d="M69 61h13v3h3v7H66v-7h3z"/>
     <path fill="#fff0d7" d="M117 10h218v4h4v39h-4v4H117v-4h-4V42h-12v-3h4v-3h4v-3h4V14h4z"/>
   </g>
-  <g font-family="Consolas,'Liberation Mono',monospace" font-size="13" text-anchor="middle" fill="#291c46">
+  <g class="caption" font-family="Consolas,'Liberation Mono',monospace" font-size="13" text-anchor="middle" fill="#291c46">
     <text x="226" y="29">I fixed your bug.</text>
     <text x="226" y="46">It was delicious.</text>
   </g>

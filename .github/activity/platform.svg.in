@@ -29,6 +29,9 @@
       text{font-family:Consolas,'Liberation Mono',monospace;font-weight:bold}
       .prompt{font:22px Arial,Helvetica,sans-serif;fill:#efebff}
       .values text{font-size:21px}
+      text,#bit0 path,#bit1 path{transform-box:fill-box;transform-origin:center;scale:min(1,tan(atan2(576px,100vw)))}
+      .heading,.prompt{transform-origin:left center}
+      .stage{transform-origin:right center}
       @media (max-width:440px) {
         .stamp{font-size:9px}
         .heading{font-size:32px}

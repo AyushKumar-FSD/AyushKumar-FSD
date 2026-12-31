@@ -66,6 +66,10 @@
     <style>
       .meteor {opacity:0}
       .identity {transform:translate(9px,23px) scale(.68)}
+      /* tan(atan2(width,100vw)) gives the old width as a fraction of the new one. */
+      @media (min-width:672px) {
+        .identity {transform:scale(calc(.68 * tan(atan2(672px,100vw))));transform-origin:28px 72px}
+      }
       @media (max-width:480px) {
         .identity {transform:translate(3px,8px) scale(.9)}
       }

@@ -17,6 +17,10 @@
     <style>
       text {font-family:Consolas,'Liberation Mono',monospace;font-weight:bold;fill:#fff2dd}
       .labels text {font:20px Arial,Helvetica,sans-serif;fill:#e2dafa}
+      /* Cap the lettering at the size it had on a 576px card. */
+      text {transform-box:fill-box;transform-origin:center;scale:min(1,tan(atan2(576px,100vw)))}
+      .heading {transform-origin:left center}
+      .period {transform-origin:right center}
       @media (max-width:440px) {
         .labels text {font-size:25px}
         .scores text, .heading {font-size:30px}
