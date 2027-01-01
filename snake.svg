@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 900 272" width="900" height="272" role="img" aria-labelledby="title">
-  <title id="title">Contribution snake · Past year · 234 contributions on 33 active days · Best streak 11 days · Peak day 60 contributions</title>
+  <title id="title">Contribution snake · Past year · 235 contributions on 33 active days · Best streak 11 days · Peak day 60 contributions</title>
   <defs>
     <linearGradient id="sky" x2="1" y2=".6">
       <stop stop-color="#111331"/><stop offset=".7" stop-color="#27204c"/><stop offset="1" stop-color="#49265c"/>
@@ -196,7 +196,7 @@
     <rect class="c98" x="817" y="65" width="13" height="13" rx="2" fill="#dc7cca"/>
     <rect class="c99" x="817" y="81" width="13" height="13" rx="2" fill="#ffce80"/>
     <rect class="c100" x="817" y="97" width="13" height="13" rx="2" fill="#ff8a8c"/>
-    <rect class="c102" x="833" y="81" width="13" height="13" rx="2" fill="#9371ec"/>
+    <rect class="c102" x="833" y="81" width="13" height="13" rx="2" fill="#dc7cca"/>
     <rect class="c103" x="833" y="65" width="13" height="13" rx="2" fill="#ffce80"/>
     <rect class="c104" x="833" y="49" width="13" height="13" rx="2" fill="#9371ec"/>
     <rect class="c105" x="833" y="33" width="13" height="13" rx="2" fill="#ffce80"/>
@@ -226,7 +226,7 @@
     <path fill="#ba9dff" fill-rule="evenodd" transform="translate(734 195) scale(2)" d="M3 0h10v2h3v5h-2v1h-3v2H9v2h4v2H3v-2h4v-2H5V8H2V7H0V2h3zM2 4v2h2V4zM12 4v2h2V4z"/>
   </g>
   <g class="scores" font-size="25" text-anchor="middle">
-    <text x="137" y="218">234</text><text x="359" y="218">33</text>
+    <text x="137" y="218">235</text><text x="359" y="218">33</text>
     <text x="587" y="218">11d</text><text x="810" y="218">60</text>
   </g>
   <g class="labels" text-anchor="middle">
