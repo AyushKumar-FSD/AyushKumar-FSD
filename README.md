@@ -24,23 +24,12 @@
 <div align="center">
   <p><img src="https://raw.githubusercontent.com/AyushKumar-FSD/AyushKumar-FSD/activity/platform.svg?v=compact" width="100%" alt="Midnight Metro, a daily two-stage puzzle. Find the platform number by reading the five bits. A text version is linked below."></p>
 
-  <details>
-    <summary><picture><img src="assets/show-platform.svg" width="144" height="32" align="absmiddle" alt="Show platform"></picture></summary>
-    <p>Add the values under the lit tiles.</p>
-    <p><img src="https://raw.githubusercontent.com/AyushKumar-FSD/AyushKumar-FSD/activity/route.svg?v=compact" width="100%" alt="Platform answer and route map. Find the quickest trip from A to D. The lines run both ways."></p>
-    <details>
-      <summary><picture><img src="assets/fastest-route.svg" width="144" height="32" align="absmiddle" alt="Fastest route"></picture></summary>
-      <br>
-      <p><img src="https://raw.githubusercontent.com/AyushKumar-FSD/AyushKumar-FSD/activity/home.svg?v=compact" width="100%" alt="The cat arrives home. The fastest route and travel time are also in the text version."></p>
-      <p>A detour through B–C can save time.</p>
-    </details>
-  </details>
+  <p>
+    <a href="game/platform.md"><img src="assets/show-platform.svg?v=arrow" width="144" height="32" alt="Show platform"></a>
+    <a href="game/route.md"><img src="assets/fastest-route.svg?v=arrow" width="144" height="32" alt="Fastest route"></a>
+  </p>
 
   <p><sub>A new trip every day · <a href="https://github.com/AyushKumar-FSD/AyushKumar-FSD/blob/activity/midnight-metro.md">Play in text mode</a></sub></p>
 
-  <details>
-    <summary><picture><img src="assets/pet-cat.svg" width="144" height="32" align="absmiddle" alt="Pet the cat"></picture></summary>
-    <br>
-    <p><img src="assets/cat.svg?v=compact" width="100%" alt="A happy cat at a keyboard says “I fixed your bug. It was delicious.”"></p>
-  </details>
+  <p><a href="game/cat.md"><img src="assets/pet-cat.svg?v=arrow" width="144" height="32" alt="Pet the cat"></a></p>
 </div>
