@@ -10,18 +10,21 @@
     <style>
       .card {width:49.4%;height:100%}
       .joke {transform:translate(50.6%,0)}
-      text {font:14px Arial,Helvetica,sans-serif;fill:#fff3df}
-      .label {font:bold 13px Consolas,'Liberation Mono',monospace;fill:currentColor}
-      .date {font:12px Consolas,'Liberation Mono',monospace;fill:#c7bddf;transform:translateX(-50.6%)}
+      text {font:500 14.5px Bahnschrift,'Avenir Next',system-ui,sans-serif;fill:#fff5e5}
+      .label {font-size:12.5px;font-weight:700;letter-spacing:.1em;fill:currentColor}
+      .date {font:600 11.5px ui-monospace,'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;letter-spacing:.05em;fill:#cfc6e8;transform:translateX(-50.6%)}
+      .quote {font-style:italic}
+      .quote tspan,.punchline {fill:currentColor;font-weight:650}
       .icon {transform:translate(16px,19px) scale(2)}
       @media (max-width:640px) {
         .card {width:100%;height:64px}
         .joke {transform:translate(0,68px)}
         .icon {transform:translate(12px,5px) scale(1.25)}
-        .label {transform:translate(-17px,-18px);font-size:12px}
-        .date {transform:translateY(-18px);font-size:11px}
-        .body {transform:translate(-4px,-42px)}
-        text {font-size:12px}
+        .label {transform:translate(-17px,-18px);font-size:11px}
+        .date {transform:translateY(-18px);font-size:10.5px}
+        .body {transform:translate(-4px,-38px)}
+        .body text + text {transform:translateY(-5px)}
+        text {font-size:12.5px}
       }
       @media (max-width:325px) {text {font-size:11px}}
     </style>
@@ -34,11 +37,11 @@
       <path fill="#ffaf79" d="M3 10h10v2h-1v3H4v-3H3z"/>
       <path fill="#ffe4a1" d="M3 10h10v2H3zM1 0h1v1H1zM14 8h1v1h-1z"/>
     </g>
-    <text class="label" x="59" y="36">QUOTE OF THE DAY</text>
-    <text class="date" x="100%" dx="-16" y="36" text-anchor="end">01 JAN</text>
+    <text class="label" x="59" y="38">QUOTE OF THE DAY</text>
+    <text class="date" x="100%" dx="-16" y="38" text-anchor="end">01 JAN</text>
     <g class="body">
-      <text x="16" y="79">“The first version can be tiny</text>
-      <text x="16" y="98">and still make someone's day.”</text>
+      <text class="quote" x="16" y="76"><tspan>“</tspan>The first version can be tiny</text>
+      <text class="quote" x="22" y="99">and still make someone's day.<tspan>”</tspan></text>
     </g>
   </g>
   <g class="joke" color="#ffa3bd">
@@ -48,11 +51,11 @@
       <path fill="#ffb5cb" d="M2 0h12v2h2v8h-2v1H7v1H5v1H3v-2H2v-1H0V2h2z"/>
       <path fill="#311c49" d="M3 4h2v2H3zM11 4h2v2h-2zM6 6h1v1h2V6h1v2H6z"/>
     </g>
-    <text class="label" x="59" y="36">JOKE OF THE DAY</text>
-    <text class="date" x="100%" dx="-16" y="36" text-anchor="end">01 JAN</text>
+    <text class="label" x="59" y="38">JOKE OF THE DAY</text>
+    <text class="date" x="100%" dx="-16" y="38" text-anchor="end">01 JAN</text>
     <g class="body">
-      <text x="16" y="79">I tried speed dating with SQL.</text>
-      <text x="16" y="98">Too many tables. No matches.</text>
+      <text x="16" y="76">I tried speed dating with SQL.</text>
+      <text class="punchline" x="16" y="99">Too many tables. No matches.</text>
     </g>
   </g>
 </svg>
