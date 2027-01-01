@@ -4,6 +4,9 @@ from datetime import date
 from pathlib import Path
 from random import Random
 from string import Template
+from xml.sax.saxutils import escape
+
+from daily import JOKES, QUOTES
 
 
 def puzzles(day):
@@ -46,6 +49,10 @@ def render(day, dest):
     artwork("platform", lights=lights, bits=bits)
     artwork("route", platform=platform, addition=addition, **edges)
     artwork("home", journey=journey, cost=cost)
+    quote = QUOTES[day.toordinal() % len(QUOTES)]
+    joke = JOKES[day.toordinal() % len(JOKES)]
+    artwork("daily", quote1=escape(quote[0]), quote2=escape(quote[1]),
+            joke1=escape(joke[0]), joke2=escape(joke[1]))
 
     links = "\n".join(f"- {a} to {b} takes {n} min" for (a, b), n in edges.items())
     text = f"""### Midnight Metro · {stamp}
@@ -74,6 +81,14 @@ Each line runs both ways. Travel times are in minutes.
 
 </details>
 </details>
+
+### Quote of the day
+
+> {" ".join(quote)}
+
+### Joke of the day
+
+{" ".join(joke)}
 
 [Back to Ayush’s profile](https://github.com/AyushKumar-FSD)
 """

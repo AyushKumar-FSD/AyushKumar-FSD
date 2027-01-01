@@ -39,7 +39,7 @@ jobs:
               }
             }' --jq '[.data.user.contributionsCollection.contributionCalendar.weeks[].contributionDays[]]' |
             python3 .github/activity/draw.py > "$RUNNER_TEMP/snake.svg"
-      - name: Draw the daily Midnight Metro puzzles
+      - name: Draw the daily Midnight Metro puzzles, quote and joke
         run: python3 .github/activity/metro.py "$RUNNER_TEMP"
       - name: Publish the artwork and puzzle text on the activity branch
         run: |
@@ -49,7 +49,7 @@ jobs:
           else
             git switch --orphan activity
           fi
-          files=(snake.svg platform.svg route.svg home.svg midnight-metro.md)
+          files=(snake.svg platform.svg route.svg home.svg daily.svg midnight-metro.md)
           for file in "${files[@]}"; do
             cp "$RUNNER_TEMP/$file" "$file"
           done

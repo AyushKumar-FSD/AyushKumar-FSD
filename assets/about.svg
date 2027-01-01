@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="96" role="img" aria-labelledby="title">
+  <title id="title">I build web apps with TypeScript and Python. I like tracing a bug from the interface all the way to the database.</title>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".25">
+      <stop stop-color="#13142f"/><stop offset=".7" stop-color="#1c193c"/><stop offset="1" stop-color="#342455"/>
+    </linearGradient>
+    <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect x="5" y="5" width="2" height="2" fill="#514478"/>
+    </pattern>
+    <style>
+      text {font: 14px Consolas, 'Liberation Mono', monospace; fill: #fff3df}
+      .short {display:none}
+      @media (min-width:605px) {text {transform:translateY(6px)}}
+      @media (max-width:740px) {#desk {display:none}}
+      @media (max-width:604px) {
+        .long {display:none}
+        .short {display:inline}
+        text {font-size:13px}
+      }
+      @media (max-width:380px) {text {font-size:11px}}
+      @media (max-width:318px) {text {font-size:10px}}
+      @media (prefers-reduced-motion:no-preference) {
+        .cursor {animation:blink 1.25s steps(1) infinite}
+      }
+      @keyframes blink {50% {opacity:0}}
+    </style>
+  </defs>
+  <rect width="100%" height="96" rx="6" fill="url(#night)"/>
+  <path fill="#9d8aff" d="M0 6h3v84H0z"/>
+  <g transform="translate(16 0)">
+    <text y="23"><tspan fill="#87f1cc">ayush@metro</tspan><tspan fill="#c3abff"> ~ </tspan><tspan fill="#ff8ca5">$ </tspan>cat about.txt</text>
+    <text y="46">I build web apps with <tspan fill="#82caff">TypeScript</tspan> and <tspan fill="#ffda8b">Python</tspan>.</text>
+    <text class="long" y="69">I like tracing a bug from the interface all the way to the database.<tspan class="cursor" fill="#87f1cc"> ▮</tspan></text>
+    <text class="short" y="65">I like tracing a bug from the interface<tspan x="0" dy="18">all the way to the database.</tspan><tspan class="cursor" fill="#87f1cc"> ▮</tspan></text>
+  </g>
+  <g id="desk" transform="translate(-156 0)" shape-rendering="crispEdges">
+    <svg x="100%" width="156" height="96">
+      <rect width="156" height="96" fill="url(#grid)"/>
+      <g transform="translate(11 10) scale(2)">
+        <path fill="#100f2c" d="M0 33h67v3H0zM18 1h30v2h2v22h-2v2H38v4h6v2H22v-2h6v-4H16V3h2z"/>
+        <path fill="#a99adc" d="M19 2h28v1h2v21h-2v2H18v-2h-1V4h2zM29 26h8v5h-8zM23 31h20v2H23z"/>
+        <path fill="#7266a6" d="M18 22h30v3H18zM29 26h8v2h-8z"/>
+        <path fill="#171834" d="M20 5h26v16H20z"/>
+        <path fill="#84f5d1" d="M25 9h2v2h2v2h2v1h-2v2h-2v2h-2v-3h2v-3h-2zM33 16h7v2h-7zM44 23h2v1h-2z"/>
+        <path fill="#73cfb7" d="M57 26v-5h-3v-2h-2v-4h4v2h2v3h1v-7h2v-2h2v7h-2v4h1v-2h4v3h-2v2h-4v2z"/>
+        <path fill="#ff92a3" d="M54 25h11v2h-1v5h-9v-5h-1z"/>
+        <path fill="#ffcc89" d="M54 25h11v2H54zM2 17h2v6H2zM0 19h6v2H0z"/>
+        <path fill="#c2a8fb" d="M7 25h2v6H7zM5 27h6v2H5z"/>
+      </g>
+    </svg>
+  </g>
+</svg>

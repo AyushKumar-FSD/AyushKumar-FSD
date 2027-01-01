@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1350" height="249" viewBox="0 0 900 166" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="180" role="img" aria-labelledby="title">
   <title id="title">Home · $stamp. Fastest route $journey. $cost.</title>
   <defs>
     <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#212152"/><stop offset="1" stop-color="#bc547f"/></linearGradient>
     <path id="burst" fill="currentColor" d="M-1-9h2v4h-2zM-1 5h2v4h-2zM-9-1h4v2h-4zM5-1h4v2H5zM-7-7h2v2h-2zM5-7h2v2H5zM5 5h2v2H5zM-7 5h2v2h-2z"/>
     <style>
-      text{font:bold 24px Consolas,'Liberation Mono',monospace;fill:#fff2d7}
-      .meta{font-size:20px}
-      text{transform-box:fill-box;transform-origin:left center;scale:min(1,tan(atan2(576px,100vw)))}
-      [text-anchor="end"]{transform-origin:right center}
-      @media (max-width:440px) {text{font-size:28px}.meta{font-size:25px}}
+      text {font:bold 14px Consolas,'Liberation Mono',monospace;fill:#fff2d7;text-anchor:middle}
+      .meta {font-size:12px;fill:#8ef3d5;word-spacing:normal}
+      @media (max-width:152px) {text {font-size:12px;word-spacing:-.35em}}
+      @media (max-width:110px) {text {font-size:11px;word-spacing:-.5em}}
+      @media (max-width:85px) {text,.meta {font-size:10px}}
       @media (prefers-reduced-motion:no-preference) {
         .firework{animation:pop 2.6s steps(10) infinite}
         .second{animation-delay:-1.3s}
@@ -16,9 +16,10 @@
       @keyframes pop{0%{transform:scale(.15);opacity:0}20%{opacity:1}85%,100%{transform:scale(1.4);opacity:0}}
     </style>
   </defs>
-  <rect width="900" height="166" rx="10" fill="#201d40"/>
-  <g transform="scale(5)" shape-rendering="crispEdges">
-    <rect width="56" height="38" fill="url(#dusk)"/>
+  <rect y="8" width="100%" height="172" rx="5" fill="#201d40"/>
+  <rect y="8" width="100%" height="95" rx="5" fill="url(#dusk)"/>
+  <rect y="83" width="100%" height="20" fill="#161631"/>
+  <svg y="8" height="95" viewBox="0 0 56 38" preserveAspectRatio="xMidYMax meet" shape-rendering="crispEdges">
     <g transform="translate(13 13)" color="#ffe79d"><use class="firework" xlink:href="#burst"/></g>
     <g transform="translate(42 12)" color="#86f5ef"><use class="firework second" xlink:href="#burst"/></g>
     <path fill="#161631" d="M0 24h6v4h5v-6h5v5h4v4h16v-7h8v4h4v-9h8v19H0z"/>
@@ -26,9 +27,8 @@
     <path fill="#0d0f2b" d="M18 33v-7h2v-7h2v-5h2v2h2v1h5v-1h2v-2h2v6h2v6h2v7h4v5H13v-5z"/>
     <path fill="#ffd289" d="M23 21h2v2h-2zM31 21h2v2h-2zM27 29h3v3h-3z"/>
     <path fill="#ff849b" d="M21 27h15v2H21zM27 24h2v1h-2z"/>
-  </g>
-  <text x="320" y="42" class="meta" style="fill:#8ef3d5">HOME SAFE</text>
-  <text x="863" y="42" text-anchor="end" class="meta" style="fill:#b5a1e6">$stamp</text>
-  <text x="320" y="88">$journey</text>
-  <text x="320" y="130" style="fill:#ffcc84">$cost</text>
+  </svg>
+  <text x="50%" y="123" class="meta">HOME SAFE</text>
+  <text x="50%" y="145">$journey</text>
+  <text x="50%" y="166" style="fill:#ffcc84">$cost</text>
 </svg>

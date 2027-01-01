@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1080" height="222" viewBox="0 6 360 74" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" height="180" role="img" aria-labelledby="title">
   <title id="title">A happy pixel cat at a keyboard says “I fixed your bug. It was delicious.”</title>
   <defs>
     <linearGradient id="room" x2="1" y2=".3">
@@ -7,11 +7,10 @@
     <path id="heart" fill="#ff8499" d="M-5 0h4v2h2V0h4v2h2v4H5v2H3v2H1v2h-2v-2h-2V8h-2V6h-2V2h2z"/>
     <pattern id="keys" width="6" height="4" patternUnits="userSpaceOnUse"><path fill="#aaa1d9" d="M0 0h5v3H0z"/></pattern>
     <style>
-      .caption {transform-origin:226px 34px;scale:min(1,tan(atan2(360px,100vw)))}
-      @media (min-width:520px) {
-        .caption text:first-child {transform:translate(-9ch,8px)}
-        .caption text:last-child {transform:translate(9ch,-10px)}
-      }
+      text {font:bold 13px Consolas,'Liberation Mono',monospace;fill:#fff0d7;text-anchor:middle}
+      @media (max-width:155px) {text {font-size:11px}}
+      .small {display:none}
+      @media (max-width:130px) {.wide {display:none} .small {display:inline}}
       @media (prefers-reduced-motion: no-preference) {
         .love {animation: float 2.8s steps(18) infinite}
         .later {animation-delay:-1.4s}
@@ -23,10 +22,10 @@
       @keyframes tap {30%,65% {transform:translateY(-3px)} 50%,80% {transform:translateY(0)}}
     </style>
   </defs>
-  <g shape-rendering="crispEdges">
-    <rect width="360" height="84" fill="url(#room)"/>
-    <path fill="#141331" d="M0 65h360v19H0z"/>
-    <path fill="#d77b89" d="M0 65h360v2H0z"/>
+  <rect y="8" width="100%" height="172" rx="5" fill="#141331"/>
+  <rect y="8" width="100%" height="82" rx="5" fill="url(#room)"/>
+  <rect y="88" width="100%" height="2" fill="#d77b89"/>
+  <svg y="8" height="95" viewBox="1 0 110 78" preserveAspectRatio="xMidYMax meet" shape-rendering="crispEdges">
     <path fill="#100f2c" d="M32 69v-9h4v-6h7V43h29v11h8v6h4v9z"/>
     <path fill="#f27286" d="M39 52h39v5H39z"/>
     <path fill="#ffce76" d="M55 57h7v6h-7z"/>
@@ -43,10 +42,15 @@
     <path fill="url(#keys)" d="M24 66h68v8H24z"/>
     <path class="paw" fill="#292347" d="M33 61h13v3h3v7H30v-7h3z"/>
     <path fill="#292347" d="M69 61h13v3h3v7H66v-7h3z"/>
-    <path fill="#fff0d7" d="M117 10h218v4h4v39h-4v4H117v-4h-4V42h-12v-3h4v-3h4v-3h4V14h4z"/>
+  </svg>
+  <g class="wide">
+    <text x="50%" y="134">I fixed your bug.</text>
+    <text x="50%" y="155" style="fill:#ff9db0">It was delicious.</text>
   </g>
-  <g class="caption" font-family="Consolas,'Liberation Mono',monospace" font-size="13" text-anchor="middle" fill="#291c46">
-    <text x="226" y="29">I fixed your bug.</text>
-    <text x="226" y="46">It was delicious.</text>
+  <g class="small">
+    <text x="50%" y="118">I fixed</text>
+    <text x="50%" y="134">your bug.</text>
+    <text x="50%" y="150" style="fill:#ff9db0">It was</text>
+    <text x="50%" y="166" style="fill:#ff9db0">delicious.</text>
   </g>
 </svg>

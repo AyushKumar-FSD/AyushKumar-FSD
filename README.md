@@ -3,8 +3,7 @@
 </p>
 
 <p align="center">
-  I build web apps with TypeScript and Python.<br>
-  I like tracing a bug from the interface all the way to the database.
+  <picture><img src="assets/about.svg" width="100%" height="96" alt="I build web apps with TypeScript and Python. I like tracing a bug from the interface all the way to the database."></picture>
 </p>
 
 <p align="center">
@@ -24,12 +23,30 @@
 <div align="center">
   <p><img src="https://raw.githubusercontent.com/AyushKumar-FSD/AyushKumar-FSD/activity/platform.svg?v=compact" width="100%" alt="Midnight Metro, a daily two-stage puzzle. Find the platform number by reading the five bits. A text version is linked below."></p>
 
-  <p>
-    <a href="game/platform.md"><img src="assets/show-platform.svg?v=arrow" width="144" height="32" alt="Show platform"></a>
-    <a href="game/route.md"><img src="assets/fastest-route.svg?v=arrow" width="144" height="32" alt="Fastest route"></a>
-  </p>
+  <table>
+    <tr>
+      <td width="360" align="center" valign="top">
+        <details>
+          <summary><picture><img src="assets/show-platform.svg?v=inline" width="144" height="32" align="absmiddle" alt="Show platform"></picture></summary>
+          <picture><img src="https://raw.githubusercontent.com/AyushKumar-FSD/AyushKumar-FSD/activity/route.svg?v=inline" width="100%" alt="Platform answer and map. Find the quickest route from A to D. Times are in minutes, in both directions."></picture>
+        </details>
+      </td>
+      <td width="360" align="center" valign="top">
+        <details>
+          <summary><picture><img src="assets/fastest-route.svg?v=inline" width="144" height="32" align="absmiddle" alt="Fastest route"></picture></summary>
+          <picture><img src="https://raw.githubusercontent.com/AyushKumar-FSD/AyushKumar-FSD/activity/home.svg?v=inline" width="100%" alt="The cat arrives home. The fastest route and travel time are also in the text version."></picture>
+        </details>
+      </td>
+      <td width="360" align="center" valign="top">
+        <details>
+          <summary><picture><img src="assets/pet-cat.svg?v=inline" width="144" height="32" align="absmiddle" alt="Pet the cat"></picture></summary>
+          <picture><img src="assets/cat.svg?v=inline" width="100%" alt="A happy cat at a keyboard says “I fixed your bug. It was delicious.”"></picture>
+        </details>
+      </td>
+    </tr>
+  </table>
 
   <p><sub>A new trip every day · <a href="https://github.com/AyushKumar-FSD/AyushKumar-FSD/blob/activity/midnight-metro.md">Play in text mode</a></sub></p>
 
-  <p><a href="game/cat.md"><img src="assets/pet-cat.svg?v=arrow" width="144" height="32" alt="Pet the cat"></a></p>
+  <p><picture><img src="https://raw.githubusercontent.com/AyushKumar-FSD/AyushKumar-FSD/activity/daily.svg" width="100%" height="132" alt="Motivational quote and developer joke of the day. Both are also available in text mode."></picture></p>
 </div>

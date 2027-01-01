@@ -1,7 +1,11 @@
 import unittest
 from datetime import date, timedelta
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from xml.etree import ElementTree
 
-from metro import puzzles
+from daily import JOKES, QUOTES
+from metro import puzzles, render
 
 
 class MetroTest(unittest.TestCase):
@@ -19,3 +23,17 @@ class MetroTest(unittest.TestCase):
             self.assertLess(sum(times), min(totals.values()))
         self.assertEqual(len(platforms), 25)
         self.assertEqual(len(winners), 4)
+
+    def test_daily_cards_match_text_mode(self):
+        with TemporaryDirectory() as folder:
+            dest = Path(folder)
+            for i in range(max(len(QUOTES), len(JOKES))):
+                day = date(2027, 1, 1) + timedelta(days=i)
+                render(day, dest)
+                card = ElementTree.parse(dest / "daily.svg")
+                title = card.findtext("{*}title")
+                text = (dest / "midnight-metro.md").read_text(encoding="utf-8")
+                for entries in (QUOTES, JOKES):
+                    message = " ".join(entries[day.toordinal() % len(entries)])
+                    self.assertIn(message, title)
+                    self.assertIn(message, text)
