@@ -34,7 +34,9 @@ def render(day, dest):
     values = (16, 8, 4, 2, 1)
     addition = " + ".join(str(v) for v in values if v & platform)
     journey = " → ".join(winner)
-    cost = " + ".join(map(str, times)) + f" = {sum(times)} min"
+    legs = " + ".join(map(str, times))
+    duration = f"{sum(times)} min"
+    cost = f"{legs} = {duration}"
     stamp = day.strftime("%d %b").upper()
 
     def artwork(name, **data):
@@ -48,7 +50,7 @@ def render(day, dest):
     )
     artwork("platform", lights=lights, bits=bits)
     artwork("route", platform=platform, addition=addition, **edges)
-    artwork("home", journey=journey, cost=cost)
+    artwork("home", journey=journey, cost=cost, legs=legs, duration=duration)
     quote = QUOTES[day.toordinal() % len(QUOTES)]
     joke = JOKES[day.toordinal() % len(JOKES)]
     artwork("daily", quote1=escape(quote[0]), quote2=escape(quote[1]),

@@ -4,11 +4,19 @@
     <linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#212152"/><stop offset="1" stop-color="#bc547f"/></linearGradient>
     <path id="burst" fill="currentColor" d="M-1-9h2v4h-2zM-1 5h2v4h-2zM-9-1h4v2h-4zM5-1h4v2H5zM-7-7h2v2h-2zM5-7h2v2H5zM5 5h2v2H5zM-7 5h2v2h-2z"/>
     <style>
-      text {font:bold 14px Consolas,'Liberation Mono',monospace;fill:#fff2d7;text-anchor:middle}
-      .meta {font-size:12px;fill:#8ef3d5;word-spacing:normal}
-      @media (max-width:152px) {text {font-size:12px;word-spacing:-.35em}}
-      @media (max-width:110px) {text {font-size:11px;word-spacing:-.5em}}
-      @media (max-width:85px) {text,.meta {font-size:10px}}
+      text {font:600 14px ui-monospace,'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;fill:#fff2d7;text-anchor:middle}
+      .meta {font:700 12px Bahnschrift,'Avenir Next',system-ui,sans-serif;letter-spacing:.08em;fill:#8ef3d5;word-spacing:normal}
+      .cost text {fill:#ffcc84}
+      .split {display:none}
+      @media (max-width:160px) {text {font-size:12px;word-spacing:-.35em}}
+      @media (max-width:110px) {
+        text {font-size:11px;word-spacing:-.25em}
+        .meta {transform:translateY(-6px)}
+        .journey {transform:translateY(-10px)}
+        .wide {display:none}
+        .split {display:inline}
+      }
+      @media (max-width:85px) {text,.meta {font-size:10px;letter-spacing:normal}}
       @media (prefers-reduced-motion:no-preference) {
         .firework{animation:pop 2.6s steps(10) infinite}
         .second{animation-delay:-1.3s}
@@ -29,6 +37,12 @@
     <path fill="#ff849b" d="M21 27h15v2H21zM27 24h2v1h-2z"/>
   </svg>
   <text x="50%" y="123" class="meta">HOME SAFE</text>
-  <text x="50%" y="145">$journey</text>
-  <text x="50%" y="166" style="fill:#ffcc84">$cost</text>
+  <text x="50%" y="145" class="journey">$journey</text>
+  <g class="cost">
+    <text class="wide" x="50%" y="166">$cost</text>
+    <g class="split">
+      <text x="50%" y="152">$legs</text>
+      <text x="50%" y="169">= $duration</text>
+    </g>
+  </g>
 </svg>

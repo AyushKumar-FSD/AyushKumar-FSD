@@ -23,6 +23,6 @@
       </g>
       <circle cx="17" cy="7.2" r="1.05" fill="white"/>
     </g>
-    <text x="25" y="22" font-family="Arial,Helvetica,sans-serif" font-size="12" font-weight="600" fill="#fff5e8">Instagram</text>
+    <text x="25" y="22" font-family="Bahnschrift,'Avenir Next',system-ui,sans-serif" letter-spacing=".015em" font-size="12" font-weight="600" fill="#fff5e8">Instagram</text>
   </svg>
 </svg>

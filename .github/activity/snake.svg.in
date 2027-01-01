@@ -15,11 +15,12 @@
       <path fill="#ff88aa" d="M10-1h4v-2h3v2h-2v2h2v2h-3V1h-4z"/>
     </g>
     <style>
-      text {font-family:Consolas,'Liberation Mono',monospace;font-weight:bold;fill:#fff2dd}
-      .labels text {font:20px Arial,Helvetica,sans-serif;fill:#e2dafa}
+      text {font-family:Bahnschrift,'Avenir Next',system-ui,sans-serif;font-weight:700;fill:#fff2dd}
+      .period,.scores text {font-family:ui-monospace,'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;font-weight:600;font-variant-numeric:tabular-nums}
+      .labels text {font-size:20px;font-weight:500;letter-spacing:.01em;fill:#e8e1ff}
       /* Cap the lettering at the size it had on a 576px card. */
       text {transform-box:fill-box;transform-origin:center;scale:min(1,tan(atan2(576px,100vw)))}
-      .heading {transform-origin:left center}
+      .heading {transform-origin:left center;letter-spacing:.025em}
       .period {transform-origin:right center}
       @media (max-width:440px) {
         .labels text {font-size:25px}

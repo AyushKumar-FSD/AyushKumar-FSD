@@ -26,8 +26,10 @@
       <path fill="#342149" transform="scale(.6)" d="M-6-25H7v39h11v10h-36V14h12V-9h-10v-8h6v-4h4z"/>
     </g>
     <style>
-      text{font-family:Consolas,'Liberation Mono',monospace;font-weight:bold}
-      .prompt{font:22px Arial,Helvetica,sans-serif;fill:#efebff}
+      text{font-family:ui-monospace,'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace;font-weight:600;font-variant-numeric:tabular-nums}
+      .heading,.prompt{font-family:Bahnschrift,'Avenir Next',system-ui,sans-serif}
+      .heading{font-weight:700;letter-spacing:.025em}
+      .prompt{font-weight:500;font-size:22px;fill:#efebff}
       .values text{font-size:21px}
       text,#bit0 path,#bit1 path{transform-box:fill-box;transform-origin:center;scale:min(1,tan(atan2(576px,100vw)))}
       .heading,.prompt{transform-origin:left center}

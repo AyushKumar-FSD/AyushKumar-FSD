@@ -5,7 +5,7 @@
       <stop stop-color="#302952"/><stop offset="1" stop-color="#1a1839"/>
     </linearGradient>
     <style>
-      text {font:600 12px Arial,Helvetica,sans-serif;fill:#fff5e8;text-anchor:middle}
+      text {font:600 12px Bahnschrift,'Avenir Next',system-ui,sans-serif;letter-spacing:.015em;fill:#fff5e8;text-anchor:middle}
       .small {display:none}
       @media (max-width:114px) {
         .wide {display:none}

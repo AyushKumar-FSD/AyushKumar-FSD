@@ -8,7 +8,8 @@
       <rect x="5" y="5" width="2" height="2" fill="#514478"/>
     </pattern>
     <style>
-      text {font: 14px Consolas, 'Liberation Mono', monospace; fill: #fff3df}
+      text {font: 14px ui-monospace,'Cascadia Mono','SFMono-Regular',Consolas,'Liberation Mono',monospace; fill: #fff3df}
+      .prompt, tspan[fill] {font-weight:600}
       .short {display:none}
       @media (min-width:605px) {text {transform:translateY(6px)}}
       @media (max-width:740px) {#desk {display:none}}
@@ -28,7 +29,7 @@
   <rect width="100%" height="96" rx="6" fill="url(#night)"/>
   <path fill="#9d8aff" d="M0 6h3v84H0z"/>
   <g transform="translate(16 0)">
-    <text y="23"><tspan fill="#87f1cc">ayush@metro</tspan><tspan fill="#c3abff"> ~ </tspan><tspan fill="#ff8ca5">$ </tspan>cat about.txt</text>
+    <text class="prompt" y="23"><tspan fill="#87f1cc">ayush@metro</tspan><tspan fill="#c3abff"> ~ </tspan><tspan fill="#ff8ca5">$ </tspan>cat about.txt</text>
     <text y="46">I build web apps with <tspan fill="#82caff">TypeScript</tspan> and <tspan fill="#ffda8b">Python</tspan>.</text>
     <text class="long" y="69">I like tracing a bug from the interface all the way to the database.<tspan class="cursor" fill="#87f1cc"> ▮</tspan></text>
     <text class="short" y="65">I like tracing a bug from the interface<tspan x="0" dy="18">all the way to the database.</tspan><tspan class="cursor" fill="#87f1cc"> ▮</tspan></text>
