@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1350" height="513" viewBox="0 0 900 342" role="img" aria-labelledby="title">
-  <title id="title">Platform 10 · 31 DEC. Find the fastest route from A to D. Times in minutes are AB 8, BD 5, AC 7, CD 3 and BC 7, in both directions.</title>
+  <title id="title">Platform 15 · 01 JAN. Find the fastest route from A to D. Times in minutes are AB 1, BD 3, AC 9, CD 1 and BC 1, in both directions.</title>
   <defs>
     <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="9" cy="9" r="1.4" fill="#4b3e75"/></pattern>
     <path id="time" fill="#272246" stroke="#9384bc" stroke-width="2" d="M-22-20h44v40h-44z"/>
@@ -22,9 +22,9 @@
   <rect width="900" height="342" rx="10" fill="#181630"/>
   <path fill="#322953" d="M0 10h10V0h880v10h10v45H0z"/>
   <path fill="#97f9cf" d="M24 26h7v7h6v-7h6v-6h6v-6h7v12h-6v6h-6v6h-7v6h-6v-6h-7z"/>
-  <text x="71" y="37" style="fill:#97f9cf">Platform 10</text>
-  <text x="450" y="37" text-anchor="middle">8 + 2 = 10</text>
-  <text x="865" y="37" text-anchor="end" class="meta" style="fill:#e6d8ff">31 DEC</text>
+  <text x="71" y="37" style="fill:#97f9cf">Platform 15</text>
+  <text x="450" y="37" text-anchor="middle">8 + 4 + 2 + 1 = 15</text>
+  <text x="865" y="37" text-anchor="end" class="meta" style="fill:#e6d8ff">01 JAN</text>
   <text x="28" y="92">Fastest route from A to D?</text>
   <text x="865" y="91" text-anchor="end" class="meta" style="fill:#96f7dc">02 / 02</text>
   <rect y="104" width="900" height="238" fill="url(#dots)"/>
@@ -38,11 +38,11 @@
     <g transform="translate(450 145)"><use xlink:href="#station"/><text y="8">B</text></g>
     <g transform="translate(450 291)"><use xlink:href="#station"/><text y="8">C</text></g>
     <g transform="translate(805 218)"><use xlink:href="#station"/><text y="8">D</text></g>
-    <g transform="translate(308 145)"><use xlink:href="#time"/><text y="8">8</text></g>
-    <g transform="translate(592 145)"><use xlink:href="#time"/><text y="8">5</text></g>
-    <g transform="translate(308 291)"><use xlink:href="#time"/><text y="8">7</text></g>
-    <g transform="translate(592 291)"><use xlink:href="#time"/><text y="8">3</text></g>
-    <g transform="translate(450 218)"><use xlink:href="#time"/><text y="8">7</text></g>
+    <g transform="translate(308 145)"><use xlink:href="#time"/><text y="8">1</text></g>
+    <g transform="translate(592 145)"><use xlink:href="#time"/><text y="8">3</text></g>
+    <g transform="translate(308 291)"><use xlink:href="#time"/><text y="8">9</text></g>
+    <g transform="translate(592 291)"><use xlink:href="#time"/><text y="8">1</text></g>
+    <g transform="translate(450 218)"><use xlink:href="#time"/><text y="8">1</text></g>
     <text x="221" y="226" class="units">Minutes</text>
     <text x="648" y="226" class="units">Both ways</text>
   </g>
