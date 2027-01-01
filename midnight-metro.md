@@ -29,4 +29,12 @@ Each line runs both ways. Travel times are in minutes.
 </details>
 </details>
 
+### Quote of the day
+
+> The first version can be tiny and still make someone's day.
+
+### Joke of the day
+
+I tried speed dating with SQL. Too many tables. No matches.
+
 [Back to Ayush’s profile](https://github.com/AyushKumar-FSD)
