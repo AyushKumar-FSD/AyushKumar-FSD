@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1350" height="396" viewBox="0 12 900 264" role="img" aria-labelledby="title">
-  <title id="title">Midnight Metro · 01 JAN · Which platform is binary 01111? The places are worth 16, 8, 4, 2 and 1.</title>
+  <title id="title">Midnight Metro · 02 JAN · Which platform is binary 10101? The places are worth 16, 8, 4, 2 and 1.</title>
   <defs>
     <linearGradient id="sky" x2="0" y2="1">
       <stop stop-color="#342564"/><stop offset=".48" stop-color="#eb6d9e"/><stop offset=".74" stop-color="#ffbb76"/>
@@ -80,12 +80,12 @@
       <path fill="#ff95ac" d="M49 56h2v1h-2z"/>
     </g>
     <path fill="none" stroke="#201c49" d="M0 16Q28 12 50 0M0 21Q33 12 59 0M9 8Q58 25 103 2"/>
-    <text x="50" y="38.6" font-size="7" class="stamp" text-anchor="middle" fill="#ffcf80">01 JAN</text>
+    <text x="50" y="38.6" font-size="7" class="stamp" text-anchor="middle" fill="#ffcf80">02 JAN</text>
     <path class="rain" fill="url(#rain)" opacity=".35" d="M0-100h130v204H0z"/>
   </g>
   <path stroke="#9c87cb" stroke-width="3" stroke-dasharray="8 9" d="M315 20v248"/>
   <text x="348" y="55" fill="#ffeccb" class="heading" font-size="26">Midnight Metro</text>
   <text x="866" y="53" fill="#96f7dc" class="stage" text-anchor="end" font-size="20">01 / 02</text>
   <text x="349" y="95" class="prompt">Decode the binary platform number.</text>
-  <g class="values" text-anchor="middle"><g transform="translate(389 174)"><use xlink:href="#bit0" transform="scale(.86)"/><text y="78" fill="#d4c8ff">16</text></g><g transform="translate(496 174)"><use xlink:href="#bit1" transform="scale(.86)"/><text y="78" fill="#d4c8ff">8</text></g><g transform="translate(603 174)"><use xlink:href="#bit1" transform="scale(.86)"/><text y="78" fill="#d4c8ff">4</text></g><g transform="translate(710 174)"><use xlink:href="#bit1" transform="scale(.86)"/><text y="78" fill="#d4c8ff">2</text></g><g transform="translate(817 174)"><use xlink:href="#bit1" transform="scale(.86)"/><text y="78" fill="#d4c8ff">1</text></g></g>
+  <g class="values" text-anchor="middle"><g transform="translate(389 174)"><use xlink:href="#bit1" transform="scale(.86)"/><text y="78" fill="#d4c8ff">16</text></g><g transform="translate(496 174)"><use xlink:href="#bit0" transform="scale(.86)"/><text y="78" fill="#d4c8ff">8</text></g><g transform="translate(603 174)"><use xlink:href="#bit1" transform="scale(.86)"/><text y="78" fill="#d4c8ff">4</text></g><g transform="translate(710 174)"><use xlink:href="#bit0" transform="scale(.86)"/><text y="78" fill="#d4c8ff">2</text></g><g transform="translate(817 174)"><use xlink:href="#bit1" transform="scale(.86)"/><text y="78" fill="#d4c8ff">1</text></g></g>
 </svg>
